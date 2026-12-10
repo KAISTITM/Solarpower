@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:20+09:00",
+ "updatedAt": "2026-12-11T07:20+09:00",
  "items": [
   {
    "cat": "kr",
@@ -1296,6 +1296,337 @@
    "related": [],
    "addedAt": "2026-12-10T18:20+09:00",
    "id": "054394f216015969"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-08",
+   "source": "아주경제",
+   "title": "햇빛소득마을에 전력계통 우선 접속권…12월 16일 시행",
+   "url": "https://www.ajunews.com/view/20261208092626572",
+   "summary": "전기사업법·분산에너지법 시행령 개정안이 국무회의를 통과했다. 1MW 이하 주민참여형 사업 중 행안부가 선정하고 기후부가 인정한 사업은 발전사업 허가 단계에서 접속권을 확보한다.",
+   "related": [
+    {
+     "title": "햇빛소득마을 전력망 접속 문턱 낮춘다…우선 접속권 부여",
+     "source": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026120809391910240"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "2e35ba26195cde17"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "전기신문",
+   "title": "기후부 계통 접속권 '입찰 낙찰 시 부여' 구상에 업계 절차 역전·출혈경쟁 우려",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375905",
+   "summary": "재생에너지 계통 접속권을 발전허가가 아닌 계약시장 낙찰 시점에 주는 방안을 두고 업계가 절차 순서가 뒤바뀌고 입찰 가격 경쟁이 과열될 수 있다고 지적했다.",
+   "related": [
+    {
+     "title": "재생에너지 전력망 접속권, 발전허가 아닌 낙찰 때 준다",
+     "source": "세계일보",
+     "url": "https://www.segye.com/newsView/20261127508463"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "b11523958e20c55c"
+  },
+  {
+   "cat": "policy",
+   "date": "2026-12-10",
+   "source": "기후에너지환경부(에너지데일리)",
+   "title": "RPS 계약시장 전환 관리·운영지침 개정안 행정예고 (의견 12.21까지)",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206032",
+   "summary": "2029년 말까지 기존 REC 현물시장 설비 대상 전환계약 경쟁입찰을 실시한다. 해상풍력 직접영향 어업인 1인 투자한도 5,000만원·간접 4,000만원, 주민참여 추가 REC 수익은 전액 주민 배분.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "91a59ce57eaa3306",
+   "org": "기후에너지환경부",
+   "deadline": "2026-12-21"
+  },
+  {
+   "cat": "policy",
+   "date": "2026-12-07",
+   "source": "기후에너지환경부(전기신문)",
+   "title": "해상풍력법 하위 고시 3건·훈령 1건 행정예고 (의견 12.27까지)",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375840",
+   "summary": "2028년 3월 26일 이전 허가받은 기존 해상풍력 사업과 지자체 집적화단지는 2033년 3월까지 계획입지 편입을 신청할 수 있고, 편입 시 기존 계통연계 시점을 우선 적용받는다. 민관협의회 협의를 마친 지자체엔 REC 가중치 우대가 가능하다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "3884b4f35c096c3f",
+   "org": "기후에너지환경부",
+   "deadline": "2026-12-27"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-07",
+   "source": "뉴스1",
+   "title": "한전 '스마트가전 캐시백' 11만 가구 가입…낮 시간 태양광 잉여전력 활용",
+   "url": "https://www.news1.kr/economy/trend/6378405",
+   "summary": "9~10월 주말 21일 시범운영에 가전 약 17만1,000대가 연계됐다. 한전은 내년 봄 사업 확대와 캐시백 단가 인상을 검토 중이다.",
+   "related": [
+    {
+     "title": "South Korean utility rewards households for using power in solar hours",
+     "source": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours/"
+    },
+    {
+     "title": "낮에 쓰면 전기료 할인…한전 캐시백 11만 가구",
+     "source": "서울경제TV",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612070170"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "0549de56e8a2ea2b"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "솔라투데이",
+   "title": "컨테이너형 ESS 내부 CCTV 설치 의무 폐지 추진…2027년 KEC 개정",
+   "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21310",
+   "summary": "통로가 없고 BMS 등 감시기술을 적용한 컨테이너형 ESS가 대상이다. 연말 위원회 심의를 거쳐 2027년 한국전기설비규정 개정을 추진한다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "07b5362927a79800"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "솔라투데이",
+   "title": "기후부 재생에너지 보급 혁신 TF 2차 회의…16개 광역지자체와 2030년 100GW 논의",
+   "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21306",
+   "summary": "12월 7일 김성환 장관 주재로 행안부·국토부와 16개 광역지자체가 참석했다. 지자체·공기업의 보급 역할 확대가 주요 안건이었다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "1474eb2117faee63"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "솔라투데이",
+   "title": "KETI, 폐태양광 모듈 5.4초 분리 공정 개발…소재 99.8% 회수",
+   "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21299",
+   "summary": "이중유리 구조와 유도가열을 적용해 실험용 모듈을 분리했고, 중량 기준 99.8% 이상의 소재를 회수했다. 성과 발표는 12월 3일.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "857e873d44b07bec"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-08",
+   "source": "이투뉴스",
+   "title": "에너지경제연구원, 송전망 유인규제·수요조절형 AI 데이터센터 우선 접속 제안",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=336874",
+   "summary": "12월 7일 연구성과 발표회에서 송전망 적기 건설·비용 절감 시 보상하는 유인규제와, 전력수요를 조절하는 데이터센터에 계통 우선접속·인센티브를 주는 방안을 제시했다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "632eca0e56034519"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-08",
+   "source": "뉴스트리",
+   "title": "기후솔루션 \"미래대응기금 5,000억 한전 출자 시정해야\"",
+   "url": "https://www.newstree.kr/article/view/ntr202612080001",
+   "summary": "출자 목적이 2022년 이후 한전 누적적자 36조1,000억원 해소라는 점에서 예비타당성조사 생략이 부적절하다고 주장했다. 정부는 1961년 설립 출자의 연속성을 근거로 예타를 생략했다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "091ce874b7419b16"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-09",
+   "source": "뉴스트리",
+   "title": "기후솔루션, 발전3사 1.45조원 기후전환채권 수소전환 위험 미공시 신고",
+   "url": "https://www.newstree.kr/article/view/ntr202612090008",
+   "summary": "동서·중부·남부발전의 11억달러 LNG 발전 채권 설명서에 청정수소 입찰 물량 축소(연 3,000GWh→500GWh) 위험이 빠졌다며 싱가포르 당국에 공익신고 6건을 냈다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "51e5c0766efd6c04"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "에너지신문",
+   "title": "한-에스토니아 통상장관 면담…ESS·연료전지 협력, EU 산업가속화법 대응 요청",
+   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230499",
+   "summary": "박정성 통상교섭본부장이 리나 바흐트라스 장관과 만나 에너지안보·핵심광물·R&D 협력 확대에 합의했다. 한국산 완성품·부품이 EU 법 지원 대상에 포함되도록 협조를 요청했다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "100b68e582059513"
+  },
+  {
+   "cat": "corp",
+   "date": "2026-12-08",
+   "source": "비즈워치",
+   "title": "LG에너지솔루션, 사이버공격 후 생산기지 15곳 중 13곳 재가동",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/12/08/0014",
+   "summary": "12월 6일 외부 공격을 감지해 오창 1·2공장 등 15곳을 멈췄다. 인도네시아 HLI그린파워와 중국 남경 2공장이 미가동 상태였다.",
+   "related": [
+    {
+     "title": "LG Energy Solution partially resumes battery production after cyberattack",
+     "source": "ESS News",
+     "url": "https://www.ess-news.com/2026/12/07/lg-energy-solution-partially-resumes-battery-production-after-cyberattack/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "6eede5d5a08f5cf0",
+   "tag": "krco"
+  },
+  {
+   "cat": "corp",
+   "date": "2026-12-04",
+   "source": "이투데이",
+   "title": "LS전선·대한전선, 덴마크 에네르기넷 초고압 지중케이블 3개 로트 낙찰",
+   "url": "https://www.etoday.co.kr/news/view/2656500",
+   "summary": "두 회사 합계 1억2,861만유로 규모. 프리즈미안이 제기한 이의는 집행정지 신청 기각 후 철회됐다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "12075dfacfb53e69",
+   "tag": "krco"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "title": "BNEF: 2026년 ESS 턴키 가격 109달러/kWh, 하락폭 9%로 둔화",
+   "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+   "summary": "2025년 31% 하락에서 크게 줄었다. 중국 75달러/kWh, 미국은 약 3배, 유럽 약 2배, 인도 124달러이며 미국산 배터리 시스템은 중국산보다 17% 비싸다.",
+   "related": [
+    {
+     "title": "Battery pack prices rise 5% to $117/kWh in 2026",
+     "source": "ESS News",
+     "url": "https://www.ess-news.com/2026/12/07/battery-pack-prices-rise-5-in-2026-as-storage-costs-jump/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "085e671f50686bba",
+   "orig": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "title": "호주 NSW, 재생에너지 7.1GW·장주기 저장 12.3GWh 입찰 선정",
+   "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
+   "summary": "16개 발전·6개 LDES 사업(양수 1, 배터리 5; 1,288MW/12,302MWh)이 선정됐다. LDES 물량은 2030 로드맵 목표의 약 32%.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "905916dd98574cdc",
+   "orig": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state's 'record-breaking' tenders"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "Energy-Storage.News",
+   "title": "독일 LEAG·선그로우 1GW/4GWh BESS 합의…TSO 첫 성숙도 평가로 12.4GW 배터리 접속",
+   "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul/",
+   "summary": "박스베르크 사업은 2027년 8월 착공·2028년 10월 준공 예정. 4개 TSO는 346건(156GW) 신청 중 54건 23.4GW에 접속을 제안했고 BESS 35건이 12.4GW를 차지했다.",
+   "related": [
+    {
+     "title": "Terra One, Mirai Power, Greentech, Aukera secure slices of Germany's 12.4 GW battery grid allocation",
+     "source": "ESS News",
+     "url": "https://www.ess-news.com/2026/12/09/terra-one-mirai-power-and-aukera-secure-major-slices-of-germanys-12-4-gw-battery-grid-allocation/"
+    }
+   ],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "bb17d91e68364df6",
+   "orig": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "PV Tech",
+   "title": "뉴욕전력청, 태양광 3.2GW·배터리 2.8GW 포함 2027-28 재생에너지 계획안",
+   "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
+   "summary": "운영 재생에너지 7.8GW가 목표이며 준공 시점은 2027~2033년. 의견 수렴은 2027년 3월 3일까지.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "e5edd07d588e39b2",
+   "orig": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-08",
+   "source": "Energy-Storage.News",
+   "title": "美 메인주, 첫 ESS 경쟁조달 개시…최대 360MW",
+   "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess/",
+   "summary": "목표는 200~300MW로 CMP·Versant와 계약한다. 입찰 기간 3개월, 잠정 선정 2027년 6월, 사업 최소 3MW.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "aaa1d36dbc8292e5",
+   "orig": "Maine launches first competitive energy storage solicitation for 360MW of BESS"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "ESS News",
+   "title": "인도 아다니그린, 카브다 BESS 10.14GWh로 확대…인도 계통연계 용량 절반",
+   "url": "https://www.ess-news.com/2026/12/09/adani-green-raises-khavda-battery-storage-capacity-to-10-14-gwh/",
+   "summary": "9월 6.63GWh에서 늘었다. 2030년 50GWh가 목표이며 30GW 카브다 단지는 2029년 완공 예정.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "a6fa91938c7cb5fe",
+   "orig": "Adani Green raises Khavda battery storage capacity to 10.14 GWh"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-08",
+   "source": "PV Tech",
+   "title": "中 태양광 가격 12월 정체…셀 0.275~0.295위안/W로 1.7% 하락",
+   "url": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
+   "summary": "n형 폴리실리콘은 톤당 약 4만3,000위안 보합, 웨이퍼는 1~2% 하락했다. TOPCon 모듈은 유틸리티용 0.65~0.72위안/W로 유지.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "bc4b4fd8978d9dd0",
+   "orig": "China's PV prices remain stuck despite industry's rebalancing efforts"
+  },
+  {
+   "cat": "corp",
+   "date": "2026-12-09",
+   "source": "Energy-Storage.News",
+   "title": "캐나디안솔라 ESS 수주잔고 31억달러…3분기 ESS 출하 3.6GWh(+29%)",
+   "url": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+   "summary": "모듈 출하는 3.5GW로 31% 줄었고 분기 매출 14억달러, 순손실 3억2,100만달러. 2027년 ESS 12~14GWh, 모듈 18~21GW 출하를 제시했다.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "f13ceb48b54fcfb7",
+   "tag": "glco",
+   "orig": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary's challenges take toll"
+  },
+  {
+   "cat": "corp",
+   "date": "2026-12-09",
+   "source": "Energy-Storage.News",
+   "title": "넥스트파워 ESS 부문, 성장률 20~30% 목표…AESC와 10GWh 공급계약",
+   "url": "https://www.energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition/",
+   "summary": "옛 Prevalon 시절 5~10% 전망에서 상향했다. 셀은 약 50:50으로 혼용하며 수개월 내 유럽 진출 계획.",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "5ad35854f0d14714",
+   "tag": "glco",
+   "orig": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition"
+  },
+  {
+   "cat": "conf",
+   "org": "IEEE PES",
+   "title": "2027 IEEE PES General Meeting",
+   "eventDate": "2027-07-25",
+   "endDate": "2027-07-29",
+   "place": "미국 샌프란시스코",
+   "firstDeadline": "2026-11-13",
+   "confirmed": true,
+   "note": "논문 마감 2026.11.13(종료), 채택 통보 2027년 3월 중순",
+   "intl": true,
+   "field": "전력",
+   "date": "2026-12-11",
+   "source": "IEEE PES",
+   "url": "https://pes-gm.org/2027-san-francisco/2027-call-for-papers/",
+   "summary": "",
+   "related": [],
+   "addedAt": "2026-12-11T07:20+09:00",
+   "id": "0c6e725732372142"
   }
  ],
  "demand": {
