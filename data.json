@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:20+09:00",
+ "updatedAt": "2026-12-11T18:20+09:00",
  "items": [
   {
    "cat": "kr",
@@ -1309,6 +1309,11 @@
      "title": "햇빛소득마을 전력망 접속 문턱 낮춘다…우선 접속권 부여",
      "source": "아시아경제",
      "url": "https://view.asiae.co.kr/article/2026120809391910240"
+    },
+    {
+     "title": "계통 접속 문턱 높아져…햇빛소득마을 우선권, 일반 사업은 장기계약 낙찰 연동",
+     "source": "솔라투데이",
+     "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21315"
     }
    ],
    "addedAt": "2026-12-11T07:20+09:00",
@@ -1326,6 +1331,11 @@
      "title": "재생에너지 전력망 접속권, 발전허가 아닌 낙찰 때 준다",
      "source": "세계일보",
      "url": "https://www.segye.com/newsView/20261127508463"
+    },
+    {
+     "title": "계통 접속, 선착순에서 장기계약 입찰 순위제로…2027.1.1 시행, 회수 용량 23GW",
+     "source": "전기신문",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375948"
     }
    ],
    "addedAt": "2026-12-11T07:20+09:00",
@@ -1511,7 +1521,13 @@
    "title": "호주 NSW, 재생에너지 7.1GW·장주기 저장 12.3GWh 입찰 선정",
    "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
    "summary": "16개 발전·6개 LDES 사업(양수 1, 배터리 5; 1,288MW/12,302MWh)이 선정됐다. LDES 물량은 2030 로드맵 목표의 약 32%.",
-   "related": [],
+   "related": [
+    {
+     "title": "Edify Energy, NSW 입찰서 태양광·배터리 540MW·저장 3,785MWh 확보",
+     "source": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/"
+    }
+   ],
    "addedAt": "2026-12-11T07:20+09:00",
    "id": "905916dd98574cdc",
    "orig": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state's 'record-breaking' tenders"
@@ -1627,6 +1643,378 @@
    "related": [],
    "addedAt": "2026-12-11T07:20+09:00",
    "id": "0c6e725732372142"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "전기신문",
+   "title": "전력거래소, 당진 49.8MW 태양광단지 전압 원격제어 시험 국내 첫 성공",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375960",
+   "summary": "11.25~12.1 나주 EMS에서 GS당진솔라팜2 인버터 수십 대를 하나로 묶어 무효전력·역률·전압을 제어했다. 한화솔루션이 EPC를 맡았고, 전력거래소는 내년부터 시험 대상을 늘린다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "7551975bc48b99fb"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "투데이에너지",
+   "title": "플랜잇 \"현행 설비계획대로면 2038년 전력부문 배출 1.19억톤…목표 대비 43% 초과\"",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306867",
+   "summary": "석탄 퇴출과 가스 신규 제한을 함께 하면 3,700만톤까지 줄고, 메가프로젝트 수요 30GW를 가스로 채우면 가스 발전량이 44TWh에서 224TWh로 늘어난다는 분석. 12월 14일 국회 토론회에서 발표된다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "8ebc09017cd19a53"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "이투뉴스",
+   "title": "육상풍력 공공주도 입찰 신설…2030년 6GW·국산 터빈 300기 목표, 유니슨 공급 확대",
+   "url": "https://www.e2news.com/news/articleView.html?idxno=337013",
+   "summary": "유니슨 사천공장 연산 능력은 500MW이며 주력 U4 플랫폼은 4.2~4.5MW다. 6MW급 차세대 육상 터빈과 10MW 해상 터빈 실증을 진행 중이다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "c3934c7de56b5ea5"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-07",
+   "source": "투데이에너지",
+   "title": "겨울 태양광, 시장 전력수요 4GW 낮춰…폭설 시엔 공급 급감 위험",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306562",
+   "summary": "2022년 대비 총수요는 93.7GW로 같지만 자가용·PPA 태양광 영향으로 시장수요가 86.1GW에서 82.1GW로 줄고 공급예비력은 24.2GW로 늘었다. 한파·폭설이 겹치면 최대수요가 96.0GW까지 오를 수 있다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "50e37990b481b129"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-11",
+   "source": "이투데이",
+   "title": "한화솔루션, 美 조지아 셀·모듈 사업 별도 법인으로 분리…양수가 2,375억원",
+   "url": "https://www.etoday.co.kr/news/view/2659951",
+   "summary": "한화큐셀 조지아가 모듈 사업(1,568억원, 지난해 매출 1조271억원)과 셀 사업(806억원)을 각각 신설 자회사로 현물출자한다. 양도 기준일은 12월 31일.",
+   "related": [
+    {
+     "title": "한화솔루션, 미국 태양광 생산체계 재편…모듈 사업 분리",
+     "source": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612111655550984"
+    },
+    {
+     "title": "한화솔루션, 태양광 셀 제조 사업 806억 원에 양수",
+     "source": "파이낸스투데이",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406208"
+    }
+   ],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "98a4726cc7a46069"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-10",
+   "source": "전기신문",
+   "title": "ESS PCS·연료전지 인버터 업체 데스틴파워, 공모가 6,000원 확정…22일 코스닥 상장",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375952",
+   "summary": "공모 규모 120억원, 상장 후 시총 약 862억원. ESS PCS 누적 공급 600MW 이상이며 두산퓨얼셀과 美 데이터센터용 인버터 587대 등 1,075억원 계약을 보유했다. 자금은 익산 신공장에 쓴다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "9ff95f987a0d92bf"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "전기신문",
+   "title": "HD현대에너지솔루션, 시노볼테익스 재무건전성 평가 모듈사 59곳 중 1위…2분기 연속",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375962",
+   "summary": "알트만 Z-스코어 5.86. 11월 발표된 BNEF 4분기 Tier 1 모듈 제조사 명단에도 2분기 연속 올랐다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "815aac12c29c24a6"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "China EV Home",
+   "orig": "CATL Ships First Batch of Sodium-Ion Storage Systems Ahead of 2027 Scale-Up",
+   "title": "CATL, 나트륨이온 ESS 첫 출하…푸딩 공장에 연 40GWh 증설",
+   "url": "https://chinaevhome.com/2026/12/10/catl-ships-first-batch-of-sodium-ion-storage-systems-ahead-of-2027-scale-up/",
+   "summary": "TENER Sodium 시스템은 셀 수명 1만5,000회, 컨테이너당 30MWh 이상이다. 하이퍼스트롱 60GWh, 알펜 5GWh 등 해외 계약이 있고 해외 인도는 2027년 6월 시작한다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "5ae99ab109c372ee"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "Energy-Storage.News",
+   "orig": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+   "title": "CATL, 인도네시아 카라왕에 연 6.9GWh 셀 공장 준공…EV·ESS 겸용",
+   "url": "https://energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets",
+   "summary": "60억달러 규모 인도네시아 배터리 통합 프로젝트의 1단계다. CATL의 2026년 생산능력은 498GWh, 상반기 ESS 출하는 125GWh였다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "2bdcb06fb022ec32"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-09",
+   "source": "Canary Media",
+   "orig": "Duke Energy set to build battery bigger than its entire storage fleet",
+   "title": "듀크에너지, 노스캐롤라이나 H.F. Lee 발전소에 410MW 배터리 건설",
+   "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+   "summary": "현재 듀크의 캐롤라이나 운영 배터리 합계 312MW보다 크다. 2028년 말 가동 목표이며, 2034년까지 캐롤라이나에 5.4GW 배터리를 계획하고 있다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "b728b228f485061f"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "pv magazine",
+   "orig": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+   "title": "마스다르, 두바이 태양광 3.2GW+배터리 1.6GW 사업 kWh당 2.485센트에 수주",
+   "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+   "summary": "모하메드 빈 라시드 알 막툼 태양광단지 7단계 사업이다. 같은 날 말레이시아 사라왁 무룸 저수지 400MW 수상태양광 PPA도 체결했다.",
+   "related": [
+    {
+     "title": "Masdar inks PPA for 400 MW floating PV project in Malaysia",
+     "source": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/"
+    }
+   ],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "48ee89dcde360bfc"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Analyst estimates SpaceX's first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031",
+   "title": "스페이스X 첫 HJT 셀 라인 0.7GW 추정…2031년 30GW까지 확대 전망",
+   "url": "https://www.pv-magazine.com/2026/12/11/analyst-estimates-spacexs-first-hjt-solar-cell-manufacturing-line-at-0-7-gw-sees-30-gw-buildout-by-2031/",
+   "summary": "애널리스트 추정치로, 라인은 싱굴러스 장비를 써서 텍사스 배스트롭 시설에 셀을 공급한다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "2942ffe3b1428bb8"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "ESS News",
+   "orig": "Enphase and WeaveGrid partner to introduce new virtual power plant options",
+   "title": "엔페이즈·위브그리드, 메인주 소형 배터리 프로그램에서 VPP 참여 확대",
+   "url": "https://www.ess-news.com/2026/12/10/enphase-and-weavegrid-partner-to-introduce-new-virtual-power-plant-options/",
+   "summary": "엔페이즈 배터리 보유 가구가 유틸리티 VPP에 참여할 수 있는 선택지를 늘린다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "7df500cf3ba4a4ee"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "orig": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
+   "title": "美 뉴멕시코 오테로카운티, 넥스트에라 BESS 2곳에 최대 4.68억달러 산업채권 승인",
+   "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
+   "summary": "사업지는 앨라모고도 남쪽이다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "2db065a83e092b1d"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "ESS News",
+   "orig": "Despite residential battery boom, Australian battery maker goes bankrupt, blames cheap imports",
+   "title": "호주 배터리 제조사 PowerPlus Energy 법정관리…모회사 \"보조금이 수입품 유입 키워\"",
+   "url": "https://www.ess-news.com/2026/12/10/despite-residential-battery-boom-australian-battery-maker-goes-bankrupt-blames-cheap-imports/",
+   "summary": "모회사 PPK그룹은 연방 Cheaper Home Battery 리베이트로 저가 수입 배터리가 시장을 채웠다고 밝혔다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "ce97814989bb1f17"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "PV Tech",
+   "orig": "Shutdown of Sanxing New Materials lines highlights difficulties facing China's solar glass producers",
+   "title": "中 싼싱신소재, 태양광 유리 생산라인 가동 중단…유리업계 적자 지속",
+   "url": "https://www.pv-tech.org/china-solar-glass-sanxing-shutdown-industry-downturn/",
+   "summary": "중국 태양광 유리 제조사들이 손실을 이어가는 가운데 생산라인 폐쇄를 결정했다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "71c65811c1a1a6a4"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "PV Tech",
+   "orig": "Solar inverters targeted in European Commission proposals to reduce supply chain risks",
+   "title": "EU 집행위 DiversifyEU 채택…태양광 인버터 의존도 80%, BESS 인버터 60% 대응",
+   "url": "https://www.pv-tech.org/european-commission-diversifyeu-package-solar-inverter-supply-chain-risks/",
+   "summary": "고위험 공급사의 EU 재정 사업 배제, 역외 수요 통합 플랫폼, 관세·쿼터 등 표적 무역조치를 제시했다. 구체적 제한 품목은 아직 공개되지 않았다.",
+   "related": [
+    {
+     "title": "EU targets BESS inverters in push to cut high-risk dependencies",
+     "source": "ESS News",
+     "url": "https://www.ess-news.com/2026/12/10/eu-targets-bess-inverters-in-push-to-cut-high-risk-dependencies/"
+    },
+    {
+     "title": "EU targets solar inverters in push to cut high-risk dependencies",
+     "source": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/"
+    }
+   ],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "a08922494ba5f53f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "TaiyangNews",
+   "orig": "Germany's Solar Industry Welcomes Revised EEG Package",
+   "title": "독일 EEG 개정안: 20kW 이하 지붕형 20년 고정가격, 신규 태양광단지 출력 70% 상한",
+   "url": "https://taiyangnews.info/markets/german-solar-industry-welcomes-revised-eeg-package",
+   "summary": "지붕형 요율은 2027~28년 kWh당 7센트에서 2030년 6센트로 내려가고 발코니형은 보상이 없다. 계통 혼잡 지역 태양광단지는 7년간 50% 상한. 12월 18일 연방참사원 표결 후 2027년 1월 시행 목표.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "524d3bbc1baa2c4a"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "pv magazine",
+   "orig": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+   "title": "리스타드, 2027년 세계 신규 배터리 159GW·태양광 462GW 전망",
+   "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+   "summary": "미국 신규 전력수요의 3분의 2를 데이터센터가 차지할 것으로 봤다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "b67b30e72431babf"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "orig": "Utility PPC Group brings Greece's first 4-hour duration large-scale BESS online",
+   "title": "그리스 PPC, 자국 첫 4시간형 대규모 BESS 가동",
+   "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
+   "summary": "그리스 최대 전력회사 PPC가 준공했다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "03e34ba4d043129d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "orig": "AMEA Power closes financing for Egypt's first standalone battery storage projects",
+   "title": "AMEA Power, 이집트 첫 독립형 BESS 2곳에 3.26억달러 금융 조달",
+   "url": "https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/",
+   "summary": "이집트에서 발전원과 분리된 독립형 저장 사업으로는 처음이다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "635bc357eec37cae"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Energy-Storage.News",
+   "orig": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
+   "title": "Kyon 독일 200MWh, Alight 핀란드 60MWh 배터리 착공",
+   "url": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
+   "summary": "두 독립발전사업자가 북유럽·중부유럽에서 BESS 건설을 시작했다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "5432b2c30df8e209"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Australia to fast-track national framework for plug-in solar and batteries",
+   "title": "호주, 플러그인 태양광·배터리 국가 안전기준 마련 합의…2027년 초 논의",
+   "url": "https://www.pv-magazine.com/2026/12/11/plug-in-solar-and-battery-national-framework-on-the-table-in-early-2027/",
+   "summary": "주·연방 에너지 장관들이 플러그인형 소비자 에너지자원 안전 프레임워크를 개발하기로 했다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "208ac0afc22896bc"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "pv magazine",
+   "orig": "Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar",
+   "title": "방글라데시, 공유지 6,880ha에 태양광 최대 4GW 추진",
+   "url": "https://www.pv-magazine.com/2026/12/10/bangladesh-earmarks-6880-hectares-of-public-land-for-up-to-4-gw-of-solar/",
+   "summary": "후보지로 선정된 국영 부지 15곳에서 타당성 조사를 하고 있다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "7ee7a0e52851a2dc"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "pv magazine",
+   "orig": "German study puts co-located battery revenues within 4% of standalone",
+   "title": "독일 연구: 태양광 병설 배터리 수익, 독립형보다 3.9% 낮은 수준",
+   "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
+   "summary": "2026년 6월까지 12개월 실적 기준이다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "d34820faa1cebd61"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "ESS News",
+   "orig": "Polish utility weighs 380 MW to 750 MW for pumped hydro project",
+   "title": "폴란드 타우론, 로주누프II 양수발전 380~750MW 검토…2035년 저장 3.2GW 목표",
+   "url": "https://www.ess-news.com/2026/12/10/polish-utility-weighs-380-mw-to-750-mw-for-pumped-hydro-project/",
+   "summary": "양수발전으로 채우지 못하는 나머지 저장 목표는 배터리로 충당한다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "4d648bbafffdab63"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "전기신문",
+   "title": "노르웨이 남서부 수력 저수율 46.7%…20년 중앙값보다 30.9%p 낮아",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375958",
+   "summary": "12월 6일 기준이며 20년 중앙값은 77.6%다. 노르웨이가 수출보다 국내 전력 안보를 우선할 수 있다는 내용이다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "ca60654248e0dcd4"
+  },
+  {
+   "cat": "event",
+   "kind": "forum",
+   "org": "서왕진 의원·석탄을넘어서·그린피스",
+   "title": "석탄·가스 감축 전력계획 국회 토론회",
+   "eventDate": "2026-12-14",
+   "endDate": null,
+   "place": "국회",
+   "date": "2026-12-11",
+   "source": "투데이에너지",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306867",
+   "summary": "플랜잇 김자현 팀장이 2038년 전력부문 배출 시나리오(현행 1.19억톤 vs 목표 0.83억톤)를 발표한다.",
+   "related": [],
+   "addedAt": "2026-12-11T18:20+09:00",
+   "id": "5c189dc5d94af0df"
   }
  ],
  "demand": {
