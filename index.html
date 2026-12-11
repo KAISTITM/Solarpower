@@ -190,6 +190,7 @@ main{padding:4px 18px 0}
 .qrow b{font-weight:650;font-size:15px}
 .qrow div>span{display:block;font-size:12.5px;color:var(--sub)}
 .qrow div>span.inst{font-size:12px;color:var(--pri)}
+.qrow div>span.fin,.rk span.fin{display:block;font-size:12.5px;color:var(--ink)}.qrow span.fin u,.rk span.fin u{text-decoration:none;white-space:nowrap}.qrow span.fin i,.rk span.fin i{font-style:normal;color:var(--sub)}
 .qrow div>span.bl{font-size:12.5px;color:var(--ink);font-weight:600}.qrow div>span.bl i{font-style:normal;font-weight:400;color:var(--sub)}
 .qv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .qv b{display:block;font-size:15px;font-weight:700}
@@ -325,20 +326,23 @@ function capTxt(r){if(r.cap==null)return '시총 –';const w=r.cap*rate(r.cur);
 function pTxt(r){return nf(r.p*rate(r.cur))+'원'}
 const chTxt=v=>`<span class="ch ${v>0?'up':v<0?'dn':''}">${v>0?'▲':v<0?'▼':''}${nf(Math.abs(v),2)}%</span>`;
 function blTxt(r){return r.cur==='KRW'?`<span class="bl">수주잔고 ${r.blv?esc(r.blv)+(r.blNote?` <i>(${esc(r.blNote)})</i>`:''):'<i>공시 없음</i>'}</span>`:''}
+function wonTxt(v,cur){if(v==null)return '–';const w=v*rate(cur);const a=Math.abs(w);return (w<0?'-':'')+(a>=1e12?nf(a/1e12,1)+'조원':nf(a/1e8,0)+'억원')}
+function finTxt(r){const f=market&&market.fin&&market.fin.map&&market.fin.map[r.c];if(!f)return '';const sr=f.sr_ratio!=null?nf(f.sr_ratio,0)+'%':(f.sr_note||'–');return `<span class="fin"><u>매출 ${wonTxt(f.rev_ttm,f.cur)}</u> · <u>영업이익률 ${f.opm_ttm!=null?nf(f.opm_ttm,1)+'%':'–'}</u> · <u>주주환원율 ${esc(sr)}</u>${f.tag?` <i>(${esc(f.tag)})</i>`:''}</span>`}
 function instTxt(r){const h=market&&market.holders&&market.holders.map&&market.holders.map[r.c];return h?`<span class="inst">기관 ${nf(h.inst,1)}% · 유통주식 중 ${nf(h.flt,0)}% · 대주주 ${nf(h.ins,0)}%</span>`:''}
-function qRow(r){return `<div class="qrow"><div><b>${esc(r.n)}</b><span>${esc(r.c)} · ${capTxt(r)}</span>${blTxt(r)}${instTxt(r)}</div><div class="qv"><b>${pTxt(r)}</b>${chTxt(r.ch)}</div></div>`}
+function qRow(r){return `<div class="qrow"><div><b>${esc(r.n)}</b><span>${esc(r.c)} · ${capTxt(r)}</span>${finTxt(r)}${blTxt(r)}${instTxt(r)}</div><div class="qv"><b>${pTxt(r)}</b>${chTxt(r.ch)}</div></div>`}
 function renderMarket(){
  const M=market;$('mchips').innerHTML=[['kr','국내 전력·에너지'],['gl','해외 전력망'],['rank','세계 태양광 시총'],['bl','수주잔고']].map(([k,n])=>`<button class="chip" data-msub="${k}" aria-pressed="${k===msub}">${n}</button>`).join('');
  if(!M){$('mkt').innerHTML='<div class="card"><div class="empty">시세 데이터를 불러오는 중입니다.</div></div>';return}
  const note=`<p class="mnote">${esc(asOf(M))} · <a href="${safe(M.srcUrl)}" target="_blank" rel="noopener">출처 ›</a></p>`;
  if(msub==='kr'||msub==='gl'){
   const gs=M.groups.filter(g=>msub==='gl'?g.k.startsWith('gl'):!g.k.startsWith('gl'));
+  const fn=M.fin?`<p class="mnote">매출·영업이익률은 ${esc(M.fin.basis)}, 원화 환산. 주주환원율 = (배당 + 자사주 매입) ÷ 순이익이며 ${esc(M.fin.asOf)}에 한 번 확인한 값이에요(자동 갱신 안 함). 출처: stockanalysis.com·Yahoo Finance·회사 발표.</p>`:'';
   const hn=(msub==='kr'&&M.holders)?`<p class="mnote">기관 보유율: ${esc(M.holders.src)} 기준(${esc(M.holders.asOf)} 확인). '유통주식 중'은 대주주·계열사 지분을 뺀 주식 가운데 기관 몫, '대주주'는 최대주주·계열사·임원 지분이에요. 해외 집계라 국내 공시와 다를 수 있고, 분기마다 갱신돼요.</p>`:'';
-  $('mkt').innerHTML=gs.map(g=>`<div class="sec" style="margin-top:12px"><div class="sh"><h2>${esc(g.t)}</h2></div><div class="card">${g.rows.map(qRow).join('')}</div></div>`).join('')+note+hn;return}
+  $('mkt').innerHTML=gs.map(g=>`<div class="sec" style="margin-top:12px"><div class="sh"><h2>${esc(g.t)}</h2></div><div class="card">${g.rows.map(qRow).join('')}</div></div>`).join('')+note+fn+hn;return}
  if(msub==='rank'){
   const mx=Math.max(...M.rank.map(r=>r.usd));const smx=Math.max(...(M.storage||[]).map(r=>r.usd),1);
-  $('mkt').innerHTML=`<p class="rdesc">태양광 밸류체인 상장사를 <b>시가총액(원화 환산)</b> 순으로 줄 세웠어요. 수주잔고·출하량은 공시된 경우만 함께 적었습니다.</p><div class="card">${M.rank.map((r,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(r.n)}</b><span>${esc(r.ctry)} · ${esc(r.seg)}</span></div><div class="tr"><div class="fl" style="width:${(r.usd/mx*100).toFixed(1)}%"></div></div>${r.note?`<span class="rn">${esc(r.note)}</span>`:''}</div><div class="qv"><b>${nf(r.usd*market.fx.KRW/1000,1)}조원</b>${chTxt(r.ch)}</div></div>`).join('')}</div>
-  <div class="sec"><div class="sh"><h2>참고 · ESS 배터리·통합사 시총</h2></div><div class="card">${(M.storage||[]).map((r,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(r.n)}</b><span>${esc(r.ctry)}</span></div><div class="tr"><div class="fl m" style="width:${(r.usd/smx*100).toFixed(1)}%"></div></div></div><div class="qv"><b>${nf(r.usd*market.fx.KRW/1000,1)}조원</b>${chTxt(r.ch)}</div></div>`).join('')}</div></div>${note}<p class="mnote">원화 환산 환율: 1달러 = ${nf(M.fx.KRW,2)}원 (위안·루피·홍콩달러는 달러를 거쳐 환산). 한화솔루션·OCI홀딩스는 태양광 외 사업이 포함된 전사 시총입니다.</p>`;return}
+  $('mkt').innerHTML=`<p class="rdesc">태양광 밸류체인 상장사를 <b>시가총액(원화 환산)</b> 순으로 줄 세웠어요. 수주잔고·출하량은 공시된 경우만 함께 적었습니다.</p><div class="card">${M.rank.map((r,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(r.n)}</b><span>${esc(r.ctry)} · ${esc(r.seg)}</span></div><div class="tr"><div class="fl" style="width:${(r.usd/mx*100).toFixed(1)}%"></div></div>${finTxt(r)}${r.note?`<span class="rn">${esc(r.note)}</span>`:''}</div><div class="qv"><b>${nf(r.usd*market.fx.KRW/1000,1)}조원</b>${chTxt(r.ch)}</div></div>`).join('')}</div>
+  <div class="sec"><div class="sh"><h2>참고 · ESS 배터리·통합사 시총</h2></div><div class="card">${(M.storage||[]).map((r,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(r.n)}</b><span>${esc(r.ctry)}</span></div>${finTxt(r)}<div class="tr"><div class="fl m" style="width:${(r.usd/smx*100).toFixed(1)}%"></div></div></div><div class="qv"><b>${nf(r.usd*market.fx.KRW/1000,1)}조원</b>${chTxt(r.ch)}</div></div>`).join('')}</div></div>${note}<p class="mnote">원화 환산 환율: 1달러 = ${nf(M.fx.KRW,2)}원 (위안·루피·홍콩달러는 달러를 거쳐 환산). 한화솔루션·OCI홀딩스는 태양광 외 사업이 포함된 전사 시총입니다.</p>`;return}
  const bm=Math.max(...M.backlog.map(b=>b.won));
  $('mkt').innerHTML=`<p class="rdesc">전력기기·태양광·ESS 업체가 공시한 <b>수주잔고</b>예요. 막대는 원화 환산(조원) 기준 비교입니다.</p><div class="card">${M.backlog.map((b,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(b.n)}</b><span>${esc(b.src)} · <a href="${safe(b.url)}" target="_blank" rel="noopener">원문 ›</a></span></div><div class="tr"><div class="fl" style="width:${(b.won/bm*100).toFixed(1)}%"></div></div></div><div class="qv"><b>${esc(b.v)}</b></div></div>`).join('')}</div><p class="mnote">모든 금액은 원화 기준이에요. 달러 잔고는 1달러=${nf(M.fx.KRW,0)}원으로 환산했고, HD현대일렉트릭은 보도된 원화 환산액이에요.</p>`;
 }

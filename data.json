@@ -2345,6 +2345,24 @@
       "cap": 631000000000.0,
       "note": "",
       "blv": null
+     },
+     {
+      "n": "산일전기",
+      "c": "062040",
+      "cur": "KRW",
+      "p": 129500,
+      "ch": -6.02,
+      "cap": 3957000000000.0,
+      "note": ""
+     },
+     {
+      "n": "지투파워",
+      "c": "388050",
+      "cur": "KRW",
+      "p": 7710,
+      "ch": -2.65,
+      "cap": 143651000000.0,
+      "note": ""
      }
     ]
    },
@@ -2383,6 +2401,15 @@
       "note": "",
       "blv": "4.3조원",
       "blNote": "3Q26 · 역대 최대"
+     },
+     {
+      "n": "LS에코에너지",
+      "c": "229640",
+      "cur": "KRW",
+      "p": 39150,
+      "ch": -3.57,
+      "cap": 1199000000000.0,
+      "note": ""
      }
     ]
    },
@@ -2476,6 +2503,15 @@
       "cap": 1833000000000.0,
       "note": "",
       "blv": null
+     },
+     {
+      "n": "HD현대에너지솔루션",
+      "c": "322000",
+      "cur": "KRW",
+      "p": 85700,
+      "ch": -2.39,
+      "cap": 959840000000.0,
+      "note": ""
      }
     ]
    },
@@ -2524,6 +2560,99 @@
       "cap": 1903000000000.0,
       "note": "",
       "blv": null
+     }
+    ]
+   },
+   {
+    "k": "util",
+    "t": "가스·열·연료전지",
+    "rows": [
+     {
+      "n": "한국가스공사",
+      "c": "036460",
+      "cur": "KRW",
+      "p": 36700,
+      "ch": 0.41,
+      "cap": 3203000000000.0,
+      "note": ""
+     },
+     {
+      "n": "지역난방공사",
+      "c": "071320",
+      "cur": "KRW",
+      "p": 65500,
+      "ch": -4.93,
+      "cap": 758408000000.0,
+      "note": ""
+     },
+     {
+      "n": "대명에너지",
+      "c": "389260",
+      "cur": "KRW",
+      "p": 13230,
+      "ch": 7.82,
+      "cap": 237033000000.0,
+      "note": ""
+     },
+     {
+      "n": "두산퓨얼셀",
+      "c": "336260",
+      "cur": "KRW",
+      "p": 27750,
+      "ch": -5.93,
+      "cap": 2188000000000.0,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "k": "batt",
+    "t": "배터리 소재",
+    "rows": [
+     {
+      "n": "에코프로",
+      "c": "086520",
+      "cur": "KRW",
+      "p": 70000,
+      "ch": -6.29,
+      "cap": 9483000000000.0,
+      "note": ""
+     },
+     {
+      "n": "에코프로비엠",
+      "c": "247540",
+      "cur": "KRW",
+      "p": 93300,
+      "ch": -5.76,
+      "cap": 10051000000000.0,
+      "note": ""
+     },
+     {
+      "n": "포스코퓨처엠",
+      "c": "003670",
+      "cur": "KRW",
+      "p": 181000,
+      "ch": -3.93,
+      "cap": 16099000000000.0,
+      "note": ""
+     },
+     {
+      "n": "엘앤에프",
+      "c": "066970",
+      "cur": "KRW",
+      "p": 75800,
+      "ch": -6.07,
+      "cap": 2990000000000.0,
+      "note": ""
+     },
+     {
+      "n": "에코프로머티",
+      "c": "450080",
+      "cur": "KRW",
+      "p": 30400,
+      "ch": -4.1,
+      "cap": 2153000000000.0,
+      "note": ""
      }
     ]
    },
@@ -2610,6 +2739,117 @@
       "p": 102.25,
       "ch": -1.21,
       "cap": 30607000000.0,
+      "note": ""
+     },
+     {
+      "n": "허벨",
+      "c": "HUBB",
+      "cur": "USD",
+      "p": 418.9,
+      "ch": 0.1,
+      "cap": 22110000000.0,
+      "note": ""
+     },
+     {
+      "n": "버티브",
+      "c": "VRT",
+      "cur": "USD",
+      "p": 172.25,
+      "ch": 1.04,
+      "cap": 65637000000.0,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "k": "glutil",
+    "t": "해외 발전·유틸리티",
+    "rows": [
+     {
+      "n": "컨스텔레이션 에너지",
+      "c": "CEG",
+      "cur": "USD",
+      "p": 239.31,
+      "ch": 2.64,
+      "cap": 81981000000.0,
+      "note": ""
+     },
+     {
+      "n": "비스트라",
+      "c": "VST",
+      "cur": "USD",
+      "p": 135.5,
+      "ch": 2.93,
+      "cap": 44671000000.0,
+      "note": ""
+     },
+     {
+      "n": "듀크 에너지",
+      "c": "DUK",
+      "cur": "USD",
+      "p": 129.54,
+      "ch": 0.35,
+      "cap": 100653000000.0,
+      "note": ""
+     },
+     {
+      "n": "서던 컴퍼니",
+      "c": "SO",
+      "cur": "USD",
+      "p": 93.93,
+      "ch": 0.0,
+      "cap": 109359000000.0,
+      "note": ""
+     },
+     {
+      "n": "이베르드롤라",
+      "c": "IBE.MC",
+      "cur": "EUR",
+      "p": 23.16,
+      "ch": 0.17,
+      "cap": 153739000000.0,
+      "note": ""
+     },
+     {
+      "n": "에넬",
+      "c": "ENEL.MI",
+      "cur": "EUR",
+      "p": 9.91,
+      "ch": -0.8,
+      "cap": 98294000000.0,
+      "note": ""
+     },
+     {
+      "n": "브룩필드 리뉴어블",
+      "c": "BEP",
+      "cur": "USD",
+      "p": 33.51,
+      "ch": 0.0,
+      "cap": 22861000000.0,
+      "note": ""
+     },
+     {
+      "n": "도쿄전력",
+      "c": "9501.T",
+      "cur": "KRW",
+      "p": 408.7,
+      "ch": -0.75,
+      "cap": 655018000000.0,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "k": "glpv",
+    "t": "해외 참고 종목",
+    "rows": [
+     {
+      "n": "테슬라",
+      "c": "TSLA",
+      "cur": "USD",
+      "p": 347.85,
+      "ch": -0.01,
+      "cap": 1375000000000.0,
       "note": ""
      }
     ]
@@ -3038,6 +3278,742 @@
      "inst": 23.98,
      "flt": 34.17,
      "n": 71
+    }
+   }
+  },
+  "fin": {
+   "asOf": "2026-12-11",
+   "basis": "최근 4분기 합산(대부분 4Q25~3Q26)",
+   "map": {
+    "298040": {
+     "cur": "KRW",
+     "rev_ttm": 6528777000000,
+     "opm_ttm": 13.15,
+     "sr_ratio": 10.7,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/298040/financials/?p=trailing"
+    },
+    "267260": {
+     "cur": "KRW",
+     "rev_ttm": 4521355000000,
+     "opm_ttm": 25.45,
+     "sr_ratio": 33.3,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/267260/financials/?p=trailing"
+    },
+    "010120": {
+     "cur": "KRW",
+     "rev_ttm": 6355716000000,
+     "opm_ttm": 10.5,
+     "sr_ratio": 20.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/010120/financials/?p=trailing"
+    },
+    "103590": {
+     "cur": "KRW",
+     "rev_ttm": 2395269000000,
+     "opm_ttm": 9.89,
+     "sr_ratio": 14.5,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/103590/financials/?p=trailing"
+    },
+    "033100": {
+     "cur": "KRW",
+     "rev_ttm": 152021000000,
+     "opm_ttm": 27.94,
+     "sr_ratio": 37.6,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/kosdaq/033100/financials/?p=trailing"
+    },
+    "000500": {
+     "cur": "KRW",
+     "rev_ttm": 3233117000000,
+     "opm_ttm": 3.83,
+     "sr_ratio": 8.7,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/000500/financials/?p=trailing"
+    },
+    "006260": {
+     "cur": "KRW",
+     "rev_ttm": 40369744000000,
+     "opm_ttm": 4.49,
+     "sr_ratio": 27.8,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/006260/financials/?p=trailing"
+    },
+    "001440": {
+     "cur": "KRW",
+     "rev_ttm": 4467670000000,
+     "opm_ttm": 4.38,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/001440/financials/?p=trailing"
+    },
+    "034020": {
+     "cur": "KRW",
+     "rev_ttm": 18295287000000,
+     "opm_ttm": 5.29,
+     "sr_ratio": 111.1,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/034020/financials/?p=trailing"
+    },
+    "015760": {
+     "cur": "KRW",
+     "rev_ttm": 96851977000000,
+     "opm_ttm": 8.72,
+     "sr_ratio": 17.1,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/015760/financials/?p=trailing"
+    },
+    "052690": {
+     "cur": "KRW",
+     "rev_ttm": 555423000000,
+     "opm_ttm": 7.76,
+     "sr_ratio": 216.4,
+     "sr_note": null,
+     "tag": "순이익 초과",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/052690/financials/?p=trailing"
+    },
+    "051600": {
+     "cur": "KRW",
+     "rev_ttm": 1561637000000,
+     "opm_ttm": 7.14,
+     "sr_ratio": 80.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/051600/financials/?p=trailing"
+    },
+    "475150": {
+     "cur": "KRW",
+     "rev_ttm": 744356000000,
+     "opm_ttm": 6.33,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/475150/financials/?p=trailing"
+    },
+    "009830": {
+     "cur": "KRW",
+     "rev_ttm": 16170214000000,
+     "opm_ttm": -0.01,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/009830/financials/?p=trailing"
+    },
+    "010060": {
+     "cur": "KRW",
+     "rev_ttm": 3788309000000,
+     "opm_ttm": 5.66,
+     "sr_ratio": 85.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/010060/financials/?p=trailing"
+    },
+    "112610": {
+     "cur": "KRW",
+     "rev_ttm": 2857769000000,
+     "opm_ttm": 10.89,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/112610/financials/?p=trailing"
+    },
+    "373220": {
+     "cur": "KRW",
+     "rev_ttm": 28586159000000,
+     "opm_ttm": 1.89,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/373220/financials/?p=trailing"
+    },
+    "006400": {
+     "cur": "KRW",
+     "rev_ttm": 15882266000000,
+     "opm_ttm": -0.75,
+     "sr_ratio": 0.5,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/006400/financials/?p=trailing"
+    },
+    "096770": {
+     "cur": "KRW",
+     "rev_ttm": 101276071000000,
+     "opm_ttm": 8.82,
+     "sr_ratio": 26.0,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/096770/financials/?p=trailing"
+    },
+    "178320": {
+     "cur": "KRW",
+     "rev_ttm": 1599289000000,
+     "opm_ttm": 1.48,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/kosdaq/178320/financials/?p=trailing"
+    },
+    "062040": {
+     "cur": "KRW",
+     "rev_ttm": 602640000000.0,
+     "opm_ttm": 35.57,
+     "sr_ratio": 20.7,
+     "sr_note": null,
+     "tag": "2025년 기준",
+     "src": "Yahoo key-statistics + cash-flow(TTM)",
+     "url": "https://finance.yahoo.com/quote/062040.KS/key-statistics/"
+    },
+    "388050": {
+     "cur": "KRW",
+     "rev_ttm": 81900000000.0,
+     "opm_ttm": 13.06,
+     "sr_ratio": null,
+     "sr_note": "확인 안 됨",
+     "tag": "",
+     "src": "WebSearch(IB토마토 3Q26 누적, etfshopping 4Q25)",
+     "url": "https://www.ibtomato.com/View.aspx?no=20302&type=1"
+    },
+    "229640": {
+     "cur": "KRW",
+     "rev_ttm": 1239311124200.0,
+     "opm_ttm": 6.52,
+     "sr_ratio": 16.35,
+     "sr_note": null,
+     "tag": "배당만 · 2025년 기준",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/229640.KS/key-statistics/"
+    },
+    "322000": {
+     "cur": "KRW",
+     "rev_ttm": 628330000000.0,
+     "opm_ttm": 15.93,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "배당만",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/322000.KS/key-statistics/"
+    },
+    "036460": {
+     "cur": "KRW",
+     "rev_ttm": 35810000000000.0,
+     "opm_ttm": 7.35,
+     "sr_ratio": 13.57,
+     "sr_note": null,
+     "tag": "배당만 · 2025년 기준",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/036460.KS/key-statistics/"
+    },
+    "071320": {
+     "cur": "KRW",
+     "rev_ttm": 3730000000000.0,
+     "opm_ttm": 12.63,
+     "sr_ratio": 25.62,
+     "sr_note": null,
+     "tag": "배당만 · 2025년 기준",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/071320.KS/key-statistics/"
+    },
+    "389260": {
+     "cur": "KRW",
+     "rev_ttm": 162930000000.0,
+     "opm_ttm": 20.71,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "배당만",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/389260.KQ/key-statistics/"
+    },
+    "336260": {
+     "cur": "KRW",
+     "rev_ttm": 470110000000.0,
+     "opm_ttm": -31.03,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/336260.KS/key-statistics/"
+    },
+    "086520": {
+     "cur": "KRW",
+     "rev_ttm": 3184017000000.0,
+     "opm_ttm": 5.26,
+     "sr_ratio": null,
+     "sr_note": "확인 안 됨",
+     "tag": "",
+     "src": "WebSearch(stockhub 3Q26 잠정, 디지털투데이 4Q25)",
+     "url": "https://stockhub.kr/insights/view_1793856837413_ckngtishm-ecopro-cy2026q3-earnings-20261105"
+    },
+    "247540": {
+     "cur": "KRW",
+     "rev_ttm": 2240000000000.0,
+     "opm_ttm": 4.14,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/247540.KQ/key-statistics/"
+    },
+    "003670": {
+     "cur": "KRW",
+     "rev_ttm": 2828855502000.0,
+     "opm_ttm": 1.93,
+     "sr_ratio": 187.66,
+     "sr_note": null,
+     "tag": "배당만 · 2025년 기준 · 순이익 초과",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/003670.KS/key-statistics/"
+    },
+    "066970": {
+     "cur": "KRW",
+     "rev_ttm": 3183048189600.0,
+     "opm_ttm": 6.23,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/066970.KS/key-statistics/"
+    },
+    "450080": {
+     "cur": "KRW",
+     "rev_ttm": 392510000000.0,
+     "opm_ttm": -16.65,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "배당만 · 2025년 기준",
+     "src": "Yahoo key-statistics",
+     "url": "https://finance.yahoo.com/quote/450080.KS/key-statistics/"
+    },
+    "GEV": {
+     "cur": "USD",
+     "rev_ttm": 44040000000,
+     "opm_ttm": 8.22,
+     "sr_ratio": 66.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis(Yahoo 교차확인)",
+     "url": "https://stockanalysis.com/stocks/gev/statistics/"
+    },
+    "NEE": {
+     "cur": "USD",
+     "rev_ttm": 28820000000,
+     "opm_ttm": 30.03,
+     "sr_ratio": 43.7,
+     "sr_note": null,
+     "tag": "",
+     "src": "Yahoo key-statistics + stockanalysis 현금흐름",
+     "url": "https://finance.yahoo.com/quote/NEE/key-statistics/"
+    },
+    "SU.PA": {
+     "cur": "EUR",
+     "rev_ttm": 42040000000,
+     "opm_ttm": 17.92,
+     "sr_ratio": 62.9,
+     "sr_note": null,
+     "tag": "1H26 기준",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/epa/SU/statistics/"
+    },
+    "ETN": {
+     "cur": "USD",
+     "rev_ttm": 31980000000,
+     "opm_ttm": 17.72,
+     "sr_ratio": 49.7,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/etn/statistics/"
+    },
+    "ABBN.SW": {
+     "cur": "USD",
+     "rev_ttm": 36962000000,
+     "opm_ttm": 17.69,
+     "sr_ratio": 71.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/swx/ABBN/financials/?p=trailing"
+    },
+    "6501.T": {
+     "cur": "JPY",
+     "rev_ttm": 11413403000000,
+     "opm_ttm": 11.69,
+     "sr_ratio": 93.4,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis + Yahoo 현금흐름 교차확인",
+     "url": "https://stockanalysis.com/quote/tyo/6501/financials/?p=trailing"
+    },
+    "ENR.DE": {
+     "cur": "EUR",
+     "rev_ttm": 44240000000,
+     "opm_ttm": 11.54,
+     "sr_ratio": 96.4,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/etr/ENR/statistics/"
+    },
+    "PWR": {
+     "cur": "USD",
+     "rev_ttm": 37290000000,
+     "opm_ttm": 7.07,
+     "sr_ratio": 15.2,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/pwr/statistics/"
+    },
+    "PRY.MI": {
+     "cur": "EUR",
+     "rev_ttm": 22350000000,
+     "opm_ttm": 6.74,
+     "sr_ratio": 26.3,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/bit/PRY/statistics/"
+    },
+    "300274.SZ": {
+     "cur": "CNY",
+     "rev_ttm": 71640000000,
+     "opm_ttm": 12.94,
+     "sr_ratio": 62.8,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/she/300274/statistics/"
+    },
+    "FSLR": {
+     "cur": "USD",
+     "rev_ttm": 5014000000,
+     "opm_ttm": 37.69,
+     "sr_ratio": 0.1,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/fslr/financials/?p=trailing"
+    },
+    "601012.SS": {
+     "cur": "CNY",
+     "rev_ttm": 63300000000,
+     "opm_ttm": -10.61,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/sha/601012/statistics/"
+    },
+    "NXT": {
+     "cur": "USD",
+     "rev_ttm": 3830000000,
+     "opm_ttm": 19.28,
+     "sr_ratio": 26.5,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/nxt/statistics/"
+    },
+    "600438.SS": {
+     "cur": "CNY",
+     "rev_ttm": 77870000000,
+     "opm_ttm": -11.97,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/sha/600438/statistics/"
+    },
+    "WAAREEENER.NS": {
+     "cur": "INR",
+     "rev_ttm": 314950000000,
+     "opm_ttm": 16.09,
+     "sr_ratio": 1.6,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/nse/WAAREEENER/statistics/"
+    },
+    "688223.SS": {
+     "cur": "CNY",
+     "rev_ttm": 55850000000,
+     "opm_ttm": -8.59,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/sha/688223/statistics/"
+    },
+    "PREMIERENE.NS": {
+     "cur": "INR",
+     "rev_ttm": 92610000000,
+     "opm_ttm": 25.91,
+     "sr_ratio": 1.9,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/nse/PREMIERENE/statistics/"
+    },
+    "688599.SS": {
+     "cur": "CNY",
+     "rev_ttm": 64980000000,
+     "opm_ttm": -6.5,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/sha/688599/statistics/"
+    },
+    "ENPH": {
+     "cur": "USD",
+     "rev_ttm": 1211000000,
+     "opm_ttm": 0.65,
+     "sr_ratio": 27.9,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/enph/financials/?p=trailing"
+    },
+    "002459.SZ": {
+     "cur": "CNY",
+     "rev_ttm": 40430000000,
+     "opm_ttm": -8.75,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis + Yahoo 현금흐름",
+     "url": "https://stockanalysis.com/quote/she/002459/statistics/"
+    },
+    "0968.HK": {
+     "cur": "CNY",
+     "rev_ttm": 18359501000,
+     "opm_ttm": 13.56,
+     "sr_ratio": 111.3,
+     "sr_note": null,
+     "tag": "1H26 기준 · 순이익 초과",
+     "src": "Yahoo financials/cash-flow",
+     "url": "https://finance.yahoo.com/quote/0968.HK/financials/"
+    },
+    "3800.HK": {
+     "cur": "CNY",
+     "rev_ttm": 14466975000,
+     "opm_ttm": -5.49,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "Yahoo financials/cash-flow",
+     "url": "https://finance.yahoo.com/quote/3800.HK/financials/"
+    },
+    "RUN": {
+     "cur": "USD",
+     "rev_ttm": 3851000000,
+     "opm_ttm": 6.29,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/run/financials/?p=trailing"
+    },
+    "SEDG": {
+     "cur": "USD",
+     "rev_ttm": 1318000000,
+     "opm_ttm": -11.01,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/sedg/financials/?p=trailing"
+    },
+    "FLNC": {
+     "cur": "USD",
+     "rev_ttm": 2334000000,
+     "opm_ttm": -14.78,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/flnc/financials/?p=trailing"
+    },
+    "ARRY": {
+     "cur": "USD",
+     "rev_ttm": 1122000000,
+     "opm_ttm": 4.0,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/arry/financials/?p=trailing"
+    },
+    "DQ": {
+     "cur": "USD",
+     "rev_ttm": 505240000,
+     "opm_ttm": -68.51,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/dq/financials/?p=trailing"
+    },
+    "CSIQ": {
+     "cur": "USD",
+     "rev_ttm": 4910000000,
+     "opm_ttm": -4.64,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/csiq/statistics/"
+    },
+    "300750.SZ": {
+     "cur": "CNY",
+     "rev_ttm": 582770000000,
+     "opm_ttm": 16.5,
+     "sr_ratio": 51.6,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/quote/she/300750/statistics/"
+    },
+    "CEG": {
+     "cur": "USD",
+     "rev_ttm": 34250000000.0,
+     "opm_ttm": 17.94,
+     "sr_ratio": 81.3,
+     "sr_note": null,
+     "tag": "일부 2Q26 기준",
+     "src": "stockanalysis statistics + Yahoo cash-flow(자사주)",
+     "url": "https://stockanalysis.com/stocks/ceg/statistics/"
+    },
+    "VST": {
+     "cur": "USD",
+     "rev_ttm": 20590000000.0,
+     "opm_ttm": 23.0,
+     "sr_ratio": 59.5,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/vst/statistics/"
+    },
+    "DUK": {
+     "cur": "USD",
+     "rev_ttm": 33370000000.0,
+     "opm_ttm": 27.77,
+     "sr_ratio": 63.5,
+     "sr_note": null,
+     "tag": "일부 2Q26 기준",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/duk/statistics/"
+    },
+    "SO": {
+     "cur": "USD",
+     "rev_ttm": 30180000000.0,
+     "opm_ttm": 26.96,
+     "sr_ratio": 67.8,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/so/statistics/"
+    },
+    "IBE.MC": {
+     "cur": "EUR",
+     "rev_ttm": 46080000000.0,
+     "opm_ttm": 21.36,
+     "sr_ratio": 69.0,
+     "sr_note": null,
+     "tag": "일부 2Q26 기준",
+     "src": "stockanalysis(BME)",
+     "url": "https://stockanalysis.com/quote/bme/IBE/statistics/"
+    },
+    "ENEL.MI": {
+     "cur": "EUR",
+     "rev_ttm": 84710000000.0,
+     "opm_ttm": 17.73,
+     "sr_ratio": 217.6,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "Yahoo key-statistics + stockanalysis(BIT) cash-flow",
+     "url": "https://finance.yahoo.com/quote/ENEL.MI/key-statistics/"
+    },
+    "BEP": {
+     "cur": "USD",
+     "rev_ttm": 6540000000.0,
+     "opm_ttm": 8.73,
+     "sr_ratio": null,
+     "sr_note": "순손실",
+     "tag": "",
+     "src": "Yahoo key-statistics + stockanalysis cash-flow",
+     "url": "https://finance.yahoo.com/quote/BEP/key-statistics/"
+    },
+    "9501.T": {
+     "cur": "JPY",
+     "rev_ttm": 6450000000000.0,
+     "opm_ttm": 1.35,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "일부 2Q26 기준",
+     "src": "Yahoo key-statistics + stockanalysis(TYO) cash-flow",
+     "url": "https://finance.yahoo.com/quote/9501.T/key-statistics/"
+    },
+    "HUBB": {
+     "cur": "USD",
+     "rev_ttm": 6590000000.0,
+     "opm_ttm": 20.1,
+     "sr_ratio": 55.6,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/hubb/statistics/"
+    },
+    "VRT": {
+     "cur": "USD",
+     "rev_ttm": 13120000000.0,
+     "opm_ttm": 21.11,
+     "sr_ratio": 6.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "Yahoo key-statistics + stockanalysis cash-flow",
+     "url": "https://finance.yahoo.com/quote/VRT/key-statistics/"
+    },
+    "TSLA": {
+     "cur": "USD",
+     "rev_ttm": 103570000000.0,
+     "opm_ttm": 3.4,
+     "sr_ratio": 0.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis",
+     "url": "https://stockanalysis.com/stocks/tsla/statistics/"
     }
    }
   }
