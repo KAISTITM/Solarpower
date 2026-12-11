@@ -189,6 +189,7 @@ main{padding:4px 18px 0}
 .qrow:first-child{border-top:0}
 .qrow b{font-weight:650;font-size:15px}
 .qrow div>span{display:block;font-size:12.5px;color:var(--sub)}
+.qrow div>span.inst{font-size:12px;color:var(--pri)}
 .qv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .qv b{display:block;font-size:15px;font-weight:700}
 .ch{font-size:13px;font-weight:700;color:var(--sub)}.ch.up{color:#e5484d}.ch.dn{color:#2f6fe4}
@@ -321,14 +322,16 @@ function asOf(M){const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(M.asOf|
 function capTxt(r){if(r.cap==null)return '시총 –';if(r.cur==='KRW')return '시총 '+nf(r.cap/1e12,1)+'조';const s={USD:'$',EUR:'€',CHF:'CHF ',JPY:'¥'}[r.cur]||'';return '시총 '+s+(r.cur==='JPY'?nf(r.cap/1e12,1)+'T':nf(r.cap/1e9,0)+'B')}
 function pTxt(r){const s={USD:'$',EUR:'€',CHF:'CHF ',JPY:'¥'}[r.cur]||'';return r.cur==='KRW'?nf(r.p)+'원':s+nf(r.p,r.cur==='JPY'?0:2)}
 const chTxt=v=>`<span class="ch ${v>0?'up':v<0?'dn':''}">${v>0?'▲':v<0?'▼':''}${nf(Math.abs(v),2)}%</span>`;
-function qRow(r){return `<div class="qrow"><div><b>${esc(r.n)}</b><span>${esc(r.c)} · ${capTxt(r)}</span></div><div class="qv"><b>${pTxt(r)}</b>${chTxt(r.ch)}</div></div>`}
+function instTxt(r){const h=market&&market.holders&&market.holders.map&&market.holders.map[r.c];return h?`<span class="inst">기관 ${nf(h.inst,1)}% · 유통주식 중 ${nf(h.flt,0)}% · 대주주 ${nf(h.ins,0)}%</span>`:''}
+function qRow(r){return `<div class="qrow"><div><b>${esc(r.n)}</b><span>${esc(r.c)} · ${capTxt(r)}</span>${instTxt(r)}</div><div class="qv"><b>${pTxt(r)}</b>${chTxt(r.ch)}</div></div>`}
 function renderMarket(){
  const M=market;$('mchips').innerHTML=[['kr','국내 전력·에너지'],['gl','해외 전력망'],['rank','세계 태양광 시총'],['bl','수주잔고']].map(([k,n])=>`<button class="chip" data-msub="${k}" aria-pressed="${k===msub}">${n}</button>`).join('');
  if(!M){$('mkt').innerHTML='<div class="card"><div class="empty">시세 데이터를 불러오는 중입니다.</div></div>';return}
  const note=`<p class="mnote">${esc(asOf(M))} · <a href="${safe(M.srcUrl)}" target="_blank" rel="noopener">출처 ›</a></p>`;
  if(msub==='kr'||msub==='gl'){
   const gs=M.groups.filter(g=>msub==='gl'?g.k.startsWith('gl'):!g.k.startsWith('gl'));
-  $('mkt').innerHTML=gs.map(g=>`<div class="sec" style="margin-top:12px"><div class="sh"><h2>${esc(g.t)}</h2></div><div class="card">${g.rows.map(qRow).join('')}</div></div>`).join('')+note;return}
+  const hn=(msub==='kr'&&M.holders)?`<p class="mnote">기관 보유율: ${esc(M.holders.src)} 기준(${esc(M.holders.asOf)} 확인). '유통주식 중'은 대주주·계열사 지분을 뺀 주식 가운데 기관 몫, '대주주'는 최대주주·계열사·임원 지분이에요. 해외 집계라 국내 공시와 다를 수 있고, 분기마다 갱신돼요.</p>`:'';
+  $('mkt').innerHTML=gs.map(g=>`<div class="sec" style="margin-top:12px"><div class="sh"><h2>${esc(g.t)}</h2></div><div class="card">${g.rows.map(qRow).join('')}</div></div>`).join('')+note+hn;return}
  if(msub==='rank'){
   const mx=Math.max(...M.rank.map(r=>r.usd));const smx=Math.max(...(M.storage||[]).map(r=>r.usd),1);
   $('mkt').innerHTML=`<p class="rdesc">태양광 밸류체인 상장사를 <b>시가총액(달러 환산)</b> 순으로 줄 세웠어요. 수주잔고·출하량은 공시된 경우만 함께 적었습니다.</p><div class="card">${M.rank.map((r,i)=>`<div class="rk"><span class="no">${i+1}</span><div class="rb"><div class="rt"><b>${esc(r.n)}</b><span>${esc(r.ctry)} · ${esc(r.seg)}</span></div><div class="tr"><div class="fl" style="width:${(r.usd/mx*100).toFixed(1)}%"></div></div>${r.note?`<span class="rn">${esc(r.note)}</span>`:''}</div><div class="qv"><b>$${nf(r.usd,1)}B</b>${chTxt(r.ch)}</div></div>`).join('')}</div>
