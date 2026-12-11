@@ -2299,7 +2299,9 @@
       "p": 2161000,
       "ch": 1.12,
       "cap": 20123000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "18.9조원",
+      "blNote": "중공업부문 · 3Q26"
      },
      {
       "n": "HD현대일렉트릭",
@@ -2308,7 +2310,9 @@
       "p": 524000,
       "ch": 3.14,
       "cap": 18860000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "약 12.2조원",
+      "blNote": "원화 환산 · 3Q26"
      },
      {
       "n": "LS ELECTRIC",
@@ -2317,7 +2321,9 @@
       "p": 153900,
       "ch": 0.59,
       "cap": 22888000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "7.0조원",
+      "blNote": "3Q26"
      },
      {
       "n": "일진전기",
@@ -2326,7 +2332,9 @@
       "p": 62100,
       "ch": 0.81,
       "cap": 2961000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "약 2.9조원",
+      "blNote": "원화 환산 · 3Q26"
      },
      {
       "n": "제룡전기",
@@ -2335,7 +2343,8 @@
       "p": 39300,
       "ch": -0.51,
       "cap": 631000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      }
     ]
    },
@@ -2350,7 +2359,8 @@
       "p": 266000,
       "ch": 3.3,
       "cap": 7915000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "LS",
@@ -2359,7 +2369,9 @@
       "p": 227500,
       "ch": -2.15,
       "cap": 6208000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "LS전선 7.5조원",
+      "blNote": "1Q26 · 국내외 종속 제외"
      },
      {
       "n": "대한전선",
@@ -2368,7 +2380,9 @@
       "p": 21300,
       "ch": 0.95,
       "cap": 4161000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "4.3조원",
+      "blNote": "3Q26 · 역대 최대"
      }
     ]
    },
@@ -2383,7 +2397,9 @@
       "p": 50100,
       "ch": 0.5,
       "cap": 32021000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "약 26.6조원",
+      "blNote": "3Q26 · 증권사 리뷰"
      },
      {
       "n": "한국전력",
@@ -2392,7 +2408,8 @@
       "p": 27050,
       "ch": 0.93,
       "cap": null,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "한전기술",
@@ -2401,7 +2418,8 @@
       "p": 76200,
       "ch": 0.0,
       "cap": 2899000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "한전KPS",
@@ -2410,7 +2428,8 @@
       "p": 36100,
       "ch": 0.0,
       "cap": 1624000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "SK이터닉스",
@@ -2419,7 +2438,8 @@
       "p": 31950,
       "ch": 0.47,
       "cap": 1088000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      }
     ]
    },
@@ -2434,7 +2454,8 @@
       "p": 23500,
       "ch": 2.17,
       "cap": 5287000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "OCI홀딩스",
@@ -2443,7 +2464,8 @@
       "p": 185800,
       "ch": 1.75,
       "cap": 3455000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "씨에스윈드",
@@ -2452,7 +2474,8 @@
       "p": 44050,
       "ch": -2.65,
       "cap": 1833000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      }
     ]
    },
@@ -2467,7 +2490,9 @@
       "p": 341000,
       "ch": 2.56,
       "cap": 79677000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "ESS 160GWh",
+      "blNote": "금액 미공개 · 3Q26"
      },
      {
       "n": "삼성SDI",
@@ -2476,7 +2501,9 @@
       "p": 475750,
       "ch": 2.75,
       "cap": 37478000000000.0,
-      "note": ""
+      "note": "",
+      "blv": "2028년까지 풀가동 물량",
+      "blNote": "금액 미공개 · 3Q26"
      },
      {
       "n": "SK이노베이션",
@@ -2485,7 +2512,8 @@
       "p": 99200,
       "ch": -0.4,
       "cap": 16881000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      },
      {
       "n": "서진시스템",
@@ -2494,7 +2522,8 @@
       "p": 29900,
       "ch": -0.33,
       "cap": 1903000000000.0,
-      "note": ""
+      "note": "",
+      "blv": null
      }
     ]
    },
@@ -2605,7 +2634,7 @@
     "usd": 15.73,
     "ch": -0.37,
     "seg": "모듈(CdTe)",
-    "note": "수주잔고 44.0GW · 약 135억달러(3Q)"
+    "note": "수주잔고 44.0GW · 약 17.8조원(3Q)"
    },
    {
     "n": "LONGi",
@@ -2625,7 +2654,7 @@
     "usd": 11.05,
     "ch": 0.13,
     "seg": "트래커·eBOS·ESS",
-    "note": "수주잔고 60억달러 이상(FY27 2Q)"
+    "note": "수주잔고 7.9조원 이상(FY27 2Q)"
    },
    {
     "n": "Tongwei",
@@ -2765,7 +2794,7 @@
     "usd": 1.07,
     "ch": 5.06,
     "seg": "ESS 통합",
-    "note": "수주잔고 64억달러"
+    "note": "수주잔고 8.4조원"
    },
    {
     "n": "Array Technologies",
@@ -2795,7 +2824,7 @@
     "usd": 0.26,
     "ch": 15.41,
     "seg": "모듈·ESS",
-    "note": "e-STORAGE 수주잔고 31억달러"
+    "note": "e-STORAGE 수주잔고 4.1조원"
    }
   ],
   "storage": [
@@ -2845,28 +2874,28 @@
    },
    {
     "n": "First Solar",
-    "v": "135억달러(44GW)",
+    "v": "약 17.8조원",
     "won": 17.8,
     "src": "3Q26",
     "url": "https://quartr.com/events/first-solar-inc-fslr-q3-2026_3PLkBxLz"
    },
    {
     "n": "HD현대일렉트릭",
-    "v": "88.4억달러",
+    "v": "약 12.2조원",
     "won": 12.2,
     "src": "3Q26 실적",
     "url": "https://sateconomy.co.kr/news/view/1065577086302724"
    },
    {
     "n": "Fluence",
-    "v": "64억달러",
+    "v": "약 8.4조원",
     "won": 8.4,
     "src": "최근 분기",
     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413254/0/en/battery-energy-storage-system-market-to-reach-usd-102-69-billion-by-2035-as-renewable-integration-data-center-power-demand-and-new-megafactories-accelerate-grid-storage.html"
    },
    {
     "n": "Nextpower",
-    "v": "60억달러+",
+    "v": "약 7.9조원",
     "won": 7.9,
     "src": "FY27 2Q",
     "url": "https://mercomindia.com/strong-tracker-demand-lifts-nextpowers-q2-revenue-by-23"
@@ -2880,7 +2909,7 @@
    },
    {
     "n": "Canadian Solar e-STORAGE",
-    "v": "31억달러",
+    "v": "약 4.1조원",
     "won": 4.1,
     "src": "3Q26",
     "url": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/"
