@@ -228,7 +228,7 @@ main{padding:4px 18px 0}
 .vb{display:flex;align-items:flex-end;gap:10px;height:170px;padding:26px 16px 0}
 .vb .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
 .vb .c b{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;margin-bottom:4px;white-space:nowrap}
-.vb .c i{display:block;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:var(--pri)}
+.vb .c i{display:block;flex:none;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:var(--pri)}
 .vb .c i.f{background:repeating-linear-gradient(135deg,var(--pri-bg) 0 5px,color-mix(in srgb,var(--pri) 35%,var(--pri-bg)) 5px 9px);box-shadow:inset 0 0 0 1.5px var(--pri)}
 .vb .c i.d{background:repeating-linear-gradient(135deg,var(--sun-bg) 0 5px,color-mix(in srgb,var(--sun) 45%,var(--sun-bg)) 5px 9px);box-shadow:inset 0 0 0 1.5px var(--sun)}
 .vb .c i.g{background:#2fb36a}
@@ -443,7 +443,7 @@ let STRAT=STRAT0;
 function vbars(B,sfx){
  const mx=Math.max(...B.bars.map(b=>b.v));
  const lg=[...new Set(B.bars.map(b=>b.k))].map(k=>`<span><i class="${k==='a'?'':k}"></i>${{a:'실적',f:'목표·전망',d:'잠정안',g:'실적'}[k]}</span>`).join('');
- return `<h3 class="gh">${esc(B.t)}<small>단위 ${esc(B.u)}</small></h3><div class="vlg">${lg}</div><div class="vb">${B.bars.map(b=>`<div class="c"><b>${nf(b.v,b.v%1?1:0)}</b><i class="${b.k==='a'?'':b.k}" style="height:${(b.v/mx*100).toFixed(1)}%"></i></div>`).join('')}</div><div class="vx">${B.bars.map(b=>`<span>${esc(b.x)}<br>${esc(b.s)}</span>`).join('')}</div>${sfx||''}`;
+ return `<h3 class="gh">${esc(B.t)}<small>단위 ${esc(B.u)}</small></h3><div class="vlg">${lg}</div><div class="vb">${B.bars.map(b=>`<div class="c"><b>${nf(b.v,b.v%1?1:0)}</b><i class="${b.k==='a'?'':b.k}" style="height:calc((100% - 24px) * ${(b.v/mx).toFixed(4)})"></i></div>`).join('')}</div><div class="vx">${B.bars.map(b=>`<span>${esc(b.x)}<br>${esc(b.s)}</span>`).join('')}</div>${sfx||''}`;
 }
 const srcA=(t,u)=>{const d=(road.docs||[]).find(x=>x.id===u);return `<a href="${safe(d?d.url:u)}" target="_blank" rel="noopener">${esc(t)} ›</a>`};
 const mcards=cs=>`<div class="card mk">${cs.map(c=>`<div class="mr"><div class="mh">${esc(c.h)}</div><div class="mv">${esc(c.v)}</div><div class="ms2">${esc(c.s)}</div><a href="${safe(c.url)}" target="_blank" rel="noopener">${esc(c.src)} ›</a></div>`).join('')}</div>`;
