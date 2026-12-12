@@ -149,11 +149,6 @@ main{padding:4px 18px 0}
  <div class="card" id="list"></div>
 </section>
 
-<section class="view" id="v-demand">
- <div class="sh" style="margin-top:6px"><h2>전력수요로 보기</h2></div>
- <p class="rdesc">태양광이 낮 수요를 얼마나 덜어주고, ESS가 그 전기를 어디로 옮기는지 한 화면에서 봅니다. 수치는 <b>기후에너지환경부 발표</b> 기준이며 각 줄의 출처를 누르면 원문이 열립니다.</p>
- <div id="dem"></div>
-</section>
 <style>
 .rdesc{margin:-4px 0 12px;font-size:14px;color:var(--sub)}
 .rdesc b{color:var(--pri)}
@@ -205,10 +200,11 @@ main{padding:4px 18px 0}
 .rn{display:block;font-size:12.5px;color:var(--sun-ink);font-weight:600}
 </style>
 <section class="view" id="v-road">
- <div class="sh" style="margin-top:6px"><h2>재생에너지·ESS 로드맵</h2></div>
- <p class="rdesc"><b>정부 공식 발표</b>와 <b>12차 전기본 잠정안</b>(총괄위 공개, 정부안 아님)을 구분해 표시합니다. 태그를 누르면 원문이 열립니다.</p>
- <div class="chips" id="rchips"></div>
+ <div class="sh" style="margin-top:6px"><h2>에너지 전략</h2></div>
+ <div class="chips rchips" id="rchips"></div>
+ <p class="rdesc" id="rdesc"></p>
  <div id="road"></div>
+ <div id="dem"></div>
 </section>
 <style>
 .tl{position:relative;padding-left:22px}
@@ -226,6 +222,28 @@ main{padding:4px 18px 0}
 .doc .pts li{margin:3px 0}
 .doc .src{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--sub);margin-top:8px}
 .doc .lk{margin-left:auto;font-weight:700;color:var(--pri)}
+.rchips{flex-wrap:wrap;overflow:visible;margin:0 0 12px;padding:0;gap:6px}
+.rchips .chip{padding:7px 12px;font-size:13.5px}
+.gh{margin:0;padding:14px 16px 0;font-size:15px;letter-spacing:-.01em}.gh small{font-weight:500;color:var(--sub);font-size:12px;margin-left:6px}
+.vb{display:flex;align-items:flex-end;gap:10px;height:170px;padding:26px 16px 0}
+.vb .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.vb .c b{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;margin-bottom:4px;white-space:nowrap}
+.vb .c i{display:block;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:var(--pri)}
+.vb .c i.f{background:repeating-linear-gradient(135deg,var(--pri-bg) 0 5px,color-mix(in srgb,var(--pri) 35%,var(--pri-bg)) 5px 9px);box-shadow:inset 0 0 0 1.5px var(--pri)}
+.vb .c i.d{background:repeating-linear-gradient(135deg,var(--sun-bg) 0 5px,color-mix(in srgb,var(--sun) 45%,var(--sun-bg)) 5px 9px);box-shadow:inset 0 0 0 1.5px var(--sun)}
+.vb .c i.g{background:#2fb36a}
+.vx{display:flex;gap:10px;padding:6px 16px 0}.vx span{flex:1;text-align:center;font-size:12.5px;color:var(--sub);line-height:1.3;min-width:0}
+.vlg{display:flex;flex-wrap:wrap;gap:4px 12px;padding:10px 16px 0;font-size:12px;color:var(--sub)}.vlg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px;background:var(--pri)}
+.vlg i.f{background:var(--pri-bg);box-shadow:inset 0 0 0 1.5px var(--pri)}.vlg i.d{background:var(--sun-bg);box-shadow:inset 0 0 0 1.5px var(--sun)}.vlg i.g{background:#2fb36a}
+.gsrc{display:block;margin:8px 16px 14px;font-size:12px;color:var(--sub)}.gsrc a{color:var(--pri);font-weight:600}
+.ins{background:var(--sun-bg);border-radius:16px;padding:13px 15px;margin:14px 0 0}
+.ins h3{margin:0 0 6px;font-size:14px;color:var(--sun-ink)}.ins ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.55}.ins li{margin:3px 0}
+.mk{padding:2px 16px}.mr{padding:12px 0;border-top:1px solid var(--line)}.mr:first-child{border-top:0}
+.mr .mh{font-size:12.5px;color:var(--sub);font-weight:600}.mr .mv{font-size:19px;font-weight:800;margin:1px 0 2px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.mr .ms2{font-size:13.5px;line-height:1.45}.mr a{font-size:12px;color:var(--pri);font-weight:600}
+.wg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:14px 16px 4px}
+.wg div{background:var(--pri-bg);border-radius:12px;padding:10px 12px}.wg div.h{background:var(--sun-bg)}
+.wg span{display:block;font-size:12px;color:var(--sub)}.wg b{font-size:18px;font-variant-numeric:tabular-nums}
 .foot{margin:26px 4px 8px;font-size:13px;color:var(--sub);line-height:1.6}
 </style>
 <p class="foot">노란 '일정 공지 대기'는 날짜가 아직 발표되지 않은 행사입니다. 주가는 하루 두 번 갱신되는 지연 시세로 투자 판단용이 아닙니다. 기사 요약은 원문을 직접 요약한 것입니다.</p>
@@ -233,7 +251,7 @@ main{padding:4px 18px 0}
 
 <style>
 .tb{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.tb div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.tb div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .tb button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;font-size:11px;white-space:nowrap;font-weight:600;color:var(--sub);cursor:pointer}
 .tb svg{width:24px;height:24px}
 .tb button[aria-current=page]{color:var(--pri)}
@@ -243,8 +261,7 @@ main{padding:4px 18px 0}
  <button data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#pv"/></svg>소식</button>
  <button data-go="market"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>시장</button>
  <button data-go="sched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><circle cx="15.5" cy="15" r="1.4" fill="currentColor"/></svg>일정</button>
- <button data-go="demand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c3 0 3-6 6-6s3 9 6 9 3-7 6-7"/><path d="M3 20h18"/></svg>수요</button>
- <button data-go="roadmap"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#bat"/></svg>로드맵</button>
+ <button data-go="roadmap"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#bat"/></svg>전략</button>
 </div></nav>
 </div>
 
@@ -398,20 +415,65 @@ function drawDuck(){
 }
 
 /* ── 로드맵 */
+/* ── 에너지 전략 (로드맵 + 겨울철 수요 + 글로벌 시장 + 공식 자료) */
+const STRAT0={
+ asOf:'2026-12-12',
+ kr:{t:'국내 재생에너지 설비',u:'GW',bars:[
+  {x:"'26 상반기",v:39.1,k:'a',s:'실적'},{x:"'30",v:100,k:'f',s:'정부 목표'},{x:"'35",v:163,k:'d',s:'12차 잠정'},{x:"'40",v:220,k:'d',s:'12차 잠정'}],
+  src:[['뉴시스 2026.7.27 (KDI 분석)','https://www.newsis.com/view/NISX20260727_0003724438'],['재생에너지 기본계획','dre'],['12차 전기본 잠정안','d12']],
+  cards:[
+   {h:'2030년 100GW에 필요한 보급 속도',v:'반기 6.8GW',s:'최근 5.5년 평균 반기 1.7GW의 약 4배. 태양광은 3.6배, 풍력은 10배 빨라져야 합니다.',src:'뉴시스·KDI (2026.7)',url:'https://www.newsis.com/view/NISX20260727_0003724438'},
+   {h:'ESS 중앙계약시장 누적 낙찰',v:'2,322MW',s:"1차 563MW · 2차 565MW · 3차 1,194MW(우선협상). 11차 전기본의 '29년 목표 2.22GW를 물량으로는 넘었습니다.",src:'기후부 3차 공고',url:'https://eiec.kdi.re.kr/policy/materialView.do?num=287332'},
+   {h:'배전망·변전소 ESS',v:'2030년 5GW',s:'망 증설 없이 계통 포화를 푸는 용도. 전체 ESS 총량은 12차 전기본에서 제시됩니다.',src:'전력망 혁신대책 (보도)',url:'https://zdnet.co.kr/view/?no=20260929164203'}]},
+ winter:{t:'이번 겨울 태양광 공백 (12.5~12.10)',cells:[['기간 태양광 발전량','81.8GWh',1],['전년 같은 기간','618.9GWh',1],['일 최대출력','1.7~3.4GW',0],['전년 같은 기간','16.1~21.8GW',0]],
+  s:'겨울비·흐린 날이 이어지며 6일 연속 태양광 최대출력이 3.5GW를 밑돌았고, 12월 7일 11시 30분 태양광 비중은 2.2%였습니다. LNG·석탄 예비력으로 공급 차질은 없었습니다.',src:'이투뉴스 2026.12.12',url:'https://www.e2news.com/news/articleView.html?idxno=337059'},
+ gl:{solar:{t:'세계 태양광 연간 설치',u:'GW',bars:[{x:'2025',v:655,k:'a',s:'실적'},{x:'2026',v:556,k:'f',s:'전망'}],note:'중국 2026년 약 243GW 전망 · 전년 대비 약 37% 감소. 2025년 수준 회복은 2030년으로 봅니다.',src:['BNEF (PV Tech 2026.11.30)','https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/']},
+  ess:{t:'세계 ESS 연간 설치',u:'GWh',bars:[{x:'2025',v:307,k:'g',s:'112GW'},{x:'2026',v:535,k:'f',s:'188GW'},{x:'2027',v:638,k:'f',s:'209GW'}],note:'2025년 설치의 70%가 중국·미국. 2026년엔 중국·미국·호주가 62%.',src:['BNEF H2 2026 (Energy-Storage.News 2026.10.22)','https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/']},
+  cards:[
+   {h:'세계 ESS 누적 설비',v:'3.1TW (2036)',s:'2025년 말 307GW/747GWh에서 약 10배.',src:'BNEF H2 2026',url:'https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/'},
+   {h:'2026~2031 세계 태양광 신규',v:'3.6TW',s:'대형 약 2TW · 분산형 1.5TW. 재생에너지 증가분의 약 4분의 3.',src:'IEA Renewables 2026',url:'https://www.pv-tech.org/iea-forecasts-3-6tw-of-new-solar-pv-by-2031/'},
+   {h:'세계 발전량 중 재생에너지',v:'33% → 45%',s:"2025년 → 2031년. 태양광이 '29년 수력을 넘어 최대 재생에너지원이 됩니다.",src:'IEA Renewables 2026',url:'https://www.pv-tech.org/iea-forecasts-3-6tw-of-new-solar-pv-by-2031/'},
+   {h:'미국 태양광 연간 설치',v:"'27년 50GW+",s:"정점 이후 '31년 40GW 수준으로 감소 전망.",src:'IEA Renewables 2026',url:'https://www.pv-tech.org/iea-forecasts-3-6tw-of-new-solar-pv-by-2031/'}]},
+ ins:{
+  tl:['국내 재생에너지는 반기 1.7GW 속도로는 2030년 100GW에 못 미칩니다. 2027년 계약시장 전환과 유연접속 도입이 속도를 올릴 수 있는지가 관건입니다.','ESS는 중앙계약시장 낙찰량이 11차 전기본 목표를 넘어섰고, 다음 총량은 12차 전기본 정부안에서 나옵니다.'],
+  dem:['겨울 저일사 기간에는 태양광 출력이 2~3GW대로 떨어져 피크 대응을 LNG·석탄 예비력이 맡습니다.','자가용·PPA 태양광은 맑은 날 시장수요를 4GW가량 낮추지만, 폭설·한파가 겹치면 최대수요가 96GW까지 오를 수 있습니다.'],
+  gl:['세계 태양광 설치는 중국 감소로 2026년 줄지만, ESS 설치는 같은 해 GWh 기준 70% 이상 늘어납니다.','중국·미국 비중이 큰 시장이라 두 나라 정책 변화가 수요를 크게 좌우합니다.']}
+};
+let STRAT=STRAT0;
+function vbars(B,sfx){
+ const mx=Math.max(...B.bars.map(b=>b.v));
+ const lg=[...new Set(B.bars.map(b=>b.k))].map(k=>`<span><i class="${k==='a'?'':k}"></i>${{a:'실적',f:'목표·전망',d:'잠정안',g:'실적'}[k]}</span>`).join('');
+ return `<h3 class="gh">${esc(B.t)}<small>단위 ${esc(B.u)}</small></h3><div class="vlg">${lg}</div><div class="vb">${B.bars.map(b=>`<div class="c"><b>${nf(b.v,b.v%1?1:0)}</b><i class="${b.k==='a'?'':b.k}" style="height:${(b.v/mx*100).toFixed(1)}%"></i></div>`).join('')}</div><div class="vx">${B.bars.map(b=>`<span>${esc(b.x)}<br>${esc(b.s)}</span>`).join('')}</div>${sfx||''}`;
+}
+const srcA=(t,u)=>{const d=(road.docs||[]).find(x=>x.id===u);return `<a href="${safe(d?d.url:u)}" target="_blank" rel="noopener">${esc(t)} ›</a>`};
+const mcards=cs=>`<div class="card mk">${cs.map(c=>`<div class="mr"><div class="mh">${esc(c.h)}</div><div class="mv">${esc(c.v)}</div><div class="ms2">${esc(c.s)}</div><a href="${safe(c.url)}" target="_blank" rel="noopener">${esc(c.src)} ›</a></div>`).join('')}</div>`;
+const insBox=(t,a)=>a&&a.length?`<div class="ins"><h3>${esc(t)}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
+const RCH=[['tl','연도별 로드맵'],['dem','겨울철·전력수요'],['gl','글로벌 시장'],['docs','공식 발표 자료']];
+const RDESC={tl:'<b>정부 공식 발표</b>와 <b>12차 전기본 잠정안</b>(총괄위 공개, 정부안 아님)을 구분해 표시합니다. 태그를 누르면 원문이 열립니다.',dem:'이번 겨울 수급 수치와 태양광 공백, 태양광·ESS가 하루 수요를 어떻게 바꾸는지 봅니다. 수치는 <b>기후에너지환경부 발표</b>와 보도 기준입니다.',gl:'<b>BNEF·IEA</b> 전망을 모았습니다. 막대의 빗금은 전망치입니다.',docs:'로드맵의 근거가 되는 <b>정부 발표 원문</b>입니다.'};
 function renderRoad(){
- $('rchips').innerHTML=[['tl','연도별'],['docs','근거 자료']].map(([k,n])=>`<button class="chip" data-rsub="${k}" aria-pressed="${k===rsub}">${n}</button>`).join('');
+ $('rchips').innerHTML=RCH.map(([k,n])=>`<button class="chip" data-rsub="${k}" aria-pressed="${k===rsub}">${n}</button>`).join('');
+ $('rdesc').innerHTML=RDESC[rsub]||'';
+ const S=STRAT;$('dem').style.display=rsub==='dem'?'':'none';
+ if(rsub==='dem'){
+  const W=S.winter;$('road').innerHTML=W?`<div class="card"><h3 class="gh">${esc(W.t)}</h3><div class="wg">${W.cells.map(c=>`<div class="${c[2]?'':'h'}"><span>${esc(c[0])}</span><b>${esc(c[1])}</b></div>`).join('')}</div><p class="cap">${esc(W.s)} <a href="${safe(W.url)}" target="_blank" rel="noopener" style="color:var(--pri);font-weight:600">${esc(W.src)} ›</a></p></div><div style="height:14px"></div>`:'';
+  renderDemand();$('dem').insertAdjacentHTML('beforeend',insBox('전력수요 관점 시사점',S.ins&&S.ins.dem));return}
+ if(rsub==='gl'){
+  const G=S.gl;$('road').innerHTML=`<div class="card">${vbars(G.solar,`<span class="gsrc">${esc(G.solar.note)} · <a href="${safe(G.solar.src[1])}" target="_blank" rel="noopener">${esc(G.solar.src[0])} ›</a></span>`)}</div><div style="height:12px"></div><div class="card">${vbars(G.ess,`<span class="gsrc">막대 아래 GW는 출력 기준. ${esc(G.ess.note)} · <a href="${safe(G.ess.src[1])}" target="_blank" rel="noopener">${esc(G.ess.src[0])} ›</a></span>`)}</div><div class="sec"><div class="sh"><h2>글로벌 세부</h2></div>${mcards(G.cards)}</div>${insBox('태양광·ESS 사업 관점',S.ins&&S.ins.gl)}`;return}
  const D=Object.fromEntries(road.docs.map(d=>[d.id,d]));const y=new Date().getFullYear();
  if(rsub==='tl'){
-  $('road').innerHTML=`<div class="tl">${road.milestones.map(m=>`<div class="yr${+m.year===y||+m.year===y+1?' now':''}"><h3>${esc(m.year)}</h3><div class="ms">${m.items.map(i=>{const d=D[i.doc];return `<div class="mi"><span>${esc(i.t)}</span>${d?`<a class="${d.kind==='draft'?'dr':''}" href="${safe(d.url)}" target="_blank" rel="noopener" title="${esc(d.title)}">${esc(d.short)}</a>`:''}</div>`}).join('')}</div></div>`).join('')}</div>`;
+  const K=S.kr;
+  $('road').innerHTML=`<div class="card">${vbars(K,`<span class="gsrc">${K.src.map(s=>srcA(s[0],s[1])).join(' · ')}</span>`)}</div><div class="sec"><div class="sh"><h2>국내 핵심 수치</h2></div>${mcards(K.cards)}</div>${insBox('로드맵 시사점',S.ins&&S.ins.tl)}<div class="sec"><div class="sh"><h2>연도별 주요 계획</h2></div>`+
+  `<div class="tl">${road.milestones.map(m=>`<div class="yr${+m.year===y||+m.year===y+1?' now':''}"><h3>${esc(m.year)}</h3><div class="ms">${m.items.map(i=>{const d=D[i.doc];return `<div class="mi"><span>${esc(i.t)}</span>${d?`<a class="${d.kind==='draft'?'dr':''}" href="${safe(d.url)}" target="_blank" rel="noopener" title="${esc(d.title)}">${esc(d.short)}</a>`:''}</div>`}).join('')}</div></div>`).join('')}</div></div>`;
  }else{
   $('road').innerHTML=`<div class="card">${road.docs.map(d=>`<div class="row doc"><div class="meta"><span class="tag${d.kind==='draft'?' co':''}">${d.kind==='draft'?'잠정안':d.kind==='news'?'보도 기준':'공식 발표'}</span><span>${esc(d.date)}</span><span>${esc(d.body)}</span></div><a class="tt" href="${safe(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a><ul class="pts">${(d.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="src"><a class="lk" href="${safe(d.url)}" target="_blank" rel="noopener">원문 ›</a></div></div>`).join('')}</div>`;
  }
 }
 
-function render(){stats();if(view==='home')renderHome();else if(view==='roadmap')renderRoad();else if(view==='demand')renderDemand();else if(view==='market')renderMarket();else renderList()}
+function render(){stats();if(view==='home')renderHome();else if(view==='roadmap')renderRoad();else if(view==='market')renderMarket();else renderList()}
 function go(v){
- if(!(v==='home'||v==='roadmap'||v==='demand'||v==='market'||VIEWS[v]))return;view=v;
- $('v-home').classList.toggle('on',v==='home');$('v-list').classList.toggle('on',!!VIEWS[v]);$('v-road').classList.toggle('on',v==='roadmap');$('v-demand').classList.toggle('on',v==='demand');$('v-market').classList.toggle('on',v==='market');
+ if(v==='demand'){rsub='dem';v='roadmap'}
+ if(!(v==='home'||v==='roadmap'||v==='market'||VIEWS[v]))return;view=v;
+ $('v-home').classList.toggle('on',v==='home');$('v-list').classList.toggle('on',!!VIEWS[v]);$('v-road').classList.toggle('on',v==='roadmap');$('v-market').classList.toggle('on',v==='market');
  for(const b of $('tb').children){if(b.dataset.go===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
  try{history.replaceState(null,'','#'+v)}catch(e){}
  render();scrollTo({top:0});
@@ -426,10 +488,12 @@ $('searchBtn').addEventListener('click',()=>{$('sbox').classList.toggle('on');if
 $('q').addEventListener('input',()=>{if(view!=='home'&&!VIEWS[view])go('home');else render()});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==view)go(h)});
 
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{items=j.items||[];updatedAt=j.updatedAt||'';demand=j.demand||null;road=j.roadmap||road;market=j.market||null;render()}).catch(()=>{$('home').innerHTML='<div class="sec"><div class="card"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div></div></div>'});
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{items=j.items||[];updatedAt=j.updatedAt||'';demand=j.demand||null;road=j.roadmap||road;market=j.market||null;if(j.strategy)STRAT=Object.assign({},STRAT0,j.strategy);render()}).catch(()=>{$('home').innerHTML='<div class="sec"><div class="card"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div></div></div>'});
 let start='home';try{const h=location.hash.slice(1);if(h==='home'||h==='roadmap'||h==='demand'||h==='market'||VIEWS[h])start=h}catch(e){}
 go(start);
 }
 </script>
 </body>
 </html>
+
+</body></html>

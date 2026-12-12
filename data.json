@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T18:20+09:00",
+ "updatedAt": "2026-12-12T07:20+09:00",
  "items": [
   {
    "cat": "kr",
@@ -644,26 +644,6 @@
    "related": [],
    "addedAt": "2026-12-10T14:40+09:00",
    "id": "23c40bfbfa5fee60"
-  },
-  {
-   "cat": "conf",
-   "org": "AGU",
-   "title": "AGU26 Annual Meeting",
-   "url": "https://www.agu.org/Fall-Meeting",
-   "eventDate": "2026-12-07",
-   "endDate": "2026-12-11",
-   "place": "미국 샌프란시스코",
-   "firstDeadline": null,
-   "confirmed": false,
-   "note": "세계 최대 지구·기후과학 학회. AGU27은 2027.12.13~17 워싱턴DC.",
-   "intl": true,
-   "field": "기후·지구과학",
-   "date": "2026-12-10",
-   "source": "AGU",
-   "summary": "지구·기후과학 학회. AGU27은 2027.12.13~17 워싱턴DC.",
-   "related": [],
-   "addedAt": "2026-12-10T14:40+09:00",
-   "id": "0423dc2fd9099656"
   },
   {
    "cat": "conf",
@@ -1526,6 +1506,11 @@
      "title": "Edify Energy, NSW 입찰서 태양광·배터리 540MW·저장 3,785MWh 확보",
      "source": "pv magazine",
      "url": "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/"
+    },
+    {
+     "title": "호주 라운드업: NSW 입찰 태양광 1.8GW 선정, Vertis 분산에너지 4억호주달러 투자",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/"
     }
    ],
    "addedAt": "2026-12-11T07:20+09:00",
@@ -1557,7 +1542,13 @@
    "title": "뉴욕전력청, 태양광 3.2GW·배터리 2.8GW 포함 2027-28 재생에너지 계획안",
    "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
    "summary": "운영 재생에너지 7.8GW가 목표이며 준공 시점은 2027~2033년. 의견 수렴은 2027년 3월 3일까지.",
-   "related": [],
+   "related": [
+    {
+     "title": "NYPA, 초안 전략계획에서 신규 배터리 2.8GW 목표",
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/"
+    }
+   ],
    "addedAt": "2026-12-11T07:20+09:00",
    "id": "e5edd07d588e39b2",
    "orig": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan"
@@ -1937,7 +1928,13 @@
    "title": "Kyon 독일 200MWh, Alight 핀란드 60MWh 배터리 착공",
    "url": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
    "summary": "두 독립발전사업자가 북유럽·중부유럽에서 BESS 건설을 시작했다.",
-   "related": [],
+   "related": [
+    {
+     "title": "핀란드 태양광단지, 30MW/60MWh 배터리 착공(101MW 태양광과 계통 공유)",
+     "source": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery/"
+    }
+   ],
    "addedAt": "2026-12-11T18:20+09:00",
    "id": "5432b2c30df8e209"
   },
@@ -2015,6 +2012,297 @@
    "related": [],
    "addedAt": "2026-12-11T18:20+09:00",
    "id": "5c189dc5d94af0df"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-12",
+   "source": "이투뉴스",
+   "title": "12월 5~10일 태양광 발전량 81.8GWh…전년 동기(618.9GWh)의 13%",
+   "url": "https://www.e2news.com/news/articleView.html?idxno=337059",
+   "summary": "이 기간 태양광 최대출력은 1.7~3.4GW로 6일 연속 3.5GW를 밑돌았다(전년 같은 기간 16.1~21.8GW). 12월 7일 오전 11시 30분 태양광 비중은 2.2%였고, LNG·석탄 예비력으로 공급 차질은 없었다.",
+   "related": [
+    {
+     "title": "보성 998kW 태양광, 12월 1~8일 발전량 전년비 56.6% 감소",
+     "source": "뉴스1",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6381028"
+    },
+    {
+     "title": "이례적 겨울비에 태양광 발전 90% 급감…전력도매가 고공행진",
+     "source": "에너지경제신문",
+     "url": "https://m.ekn.kr/view.php?key=20261207028079692"
+    }
+   ],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "03b1892153825249"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "솔라투데이",
+   "title": "햇빛소득마을 계통 우선접속, 12월 16일 시행…1MW 이하 주민참여형 대상",
+   "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21315",
+   "summary": "전기사업법·분산에너지법 시행령 개정안이 12월 8일 국무회의를 통과했다. 승인 마을은 발전사업 허가 단계에서 계통을 확보할 수 있으며, 정부는 2027년부터 계통 접속과 경쟁입찰을 연계할 계획이다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "e8ab630d9c15e0fc"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "투데이에너지",
+   "title": "식스티헤르츠, 일본 JEPX용 AI 입찰 시스템 개발…ESS 수익 9.1% 개선",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306866",
+   "summary": "2025년 12월~2026년 8월 시험에서 일본 9개 지역 평균 가격예측 오차가 상용 서비스보다 17.5% 낮았다. 2027년 JEPX 실거래 입찰, 2028년 수급조정시장 등 복수시장 입찰을 계획한다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "8553d30868fdd62d"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "전기신문",
+   "title": "채비, 1.2MW 대형 전기차 충전기(MCS) 상용화 준비…2027년 ESS 연계 실증",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375955",
+   "summary": "한국전기연구원 안산분원에서 기능·안전 시험을 마쳤다. 대구 연구소에서 ESS를 결합해 피크 요금을 낮추는 실증을 진행하고 고속도로 휴게소·물류거점 적용을 추진한다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "edf50ebe7a3d7f56"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "솔라투데이",
+   "title": "이온어스, 이동형 ESS 사업화로 산업부 장관 표창",
+   "url": "https://www.solartodaymag.com/news/articleView.html?idxno=21318",
+   "summary": "정부 전기차 충전차량 공급에 이어 민간 이동형 ESS 시장에 진출한 점이 반영됐다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "070f56b42039bd7d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+   "title": "스리랑카, 2029년까지 계통 ESS 1,245MW로 확대…2차 입찰가 11% 하락",
+   "url": "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11/",
+   "summary": "현재 160MW인 계통 저장설비를 2029년까지 늘리는 계획이며, 2차 ESS 입찰 최저가는 1차보다 약 11% 낮았다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "aaa8a5f84d23679c"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Chinese PV Industry Brief: PV exports up 16.9% as output falls",
+   "title": "中 1~10월 태양광 수출액 16.9% 증가…생산량은 감소",
+   "url": "https://www.pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls/",
+   "summary": "중국태양광산업협회(CPIA) 집계다. 싼샤그룹은 2027년분 모듈 약 5.24GW 공급사를 선정했다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "ba6e7ad6fdb3f2be"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "EU cross-border tender backs eight solar projects in Finland, Bulgaria",
+   "title": "EU 국경간 재생에너지 입찰, 핀란드·불가리아 태양광 8건 500MW에 3,120만유로",
+   "url": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria/",
+   "summary": "핀란드 태양광 7건과 불가리아 태양광+저장 1건이 선정됐다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "cb883b2411be0cad"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states",
+   "title": "美 워싱턴·오리건·네바다·플로리다, 11월 일사량 20년 만에 최저",
+   "url": "https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states/",
+   "summary": "솔캐스트 분석으로, 대기천(atmospheric river)과 슈퍼 엘니뇨가 원인으로 꼽혔다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "15765024e06728bf"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "EU reforms electricity grid tariffs and connection rules",
+   "title": "EU 에너지장관, 송배전 요금·계통접속 규칙 개정 합의…준비된 사업 우선접속",
+   "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules/",
+   "summary": "망 요금 체계 개편, 접속 준비가 끝난 사업 우선 처리, 스마트미터 보급 목표가 포함됐다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "78c039d493a9a89a"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Pressure mounts on China TOPCon cell prices as year-end demand fades and costs ease",
+   "title": "中 TOPCon 셀 가격 하락 압력…연말 수요 둔화·원가 하락",
+   "url": "https://www.pv-magazine.com/2026/12/11/pressure-mounts-on-china-topcon-cell-prices-as-year-end-demand-fades-and-costs-ease/",
+   "summary": "OPIS 주간 가격 동향이다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "a77d36b212804b2d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Solar PV emerges as the heart of Europe's energy transition",
+   "title": "LUT大 연구: 태양광, 금세기 중반 유럽 최대 전력원 될 수 있어",
+   "url": "https://www.pv-magazine.com/2026/12/11/solar-pv-emerges-as-the-heart-of-europes-energy-transition/",
+   "summary": "핀란드 LUT 대학의 에너지 시스템 모델링 결과다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "b5cdd9f891b43414"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Taiwan eases permitting requirements for building-mounted solar",
+   "title": "대만, 건물 외벽 태양광 일부 건축허가 면제",
+   "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+   "summary": "이격거리·구조 요건을 충족하면 외벽 부착형 설비는 일부 건축 인허가가 면제된다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "6c8fc504b14933d6"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "UrbanChain signs 200 GWh PPA for UK solar and wind",
+   "title": "英 어반체인, 태양광·풍력 200GWh 5년 PPA 체결",
+   "url": "https://www.pv-magazine.com/2026/12/11/urbanchain-signs-200-gwh-ppa-for-uk-solar-and-wind/",
+   "summary": "단스케 커모디티즈와 맺은 계약으로, 겨울철 공급량을 늘리도록 설계됐다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "b74335777c530727"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "pv magazine",
+   "orig": "Uruguay's UTE raises $30 million for 30 MW solar project",
+   "title": "우루과이 전력공사 UTE, 30MW 태양광에 3,000만달러 채권 조달",
+   "url": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project/",
+   "summary": "5년 만기 연 5.25% 고정금리 채권이며, 개인은 500달러부터 투자할 수 있다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "e95890b8755f1915"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Energy-Storage.News",
+   "orig": "From MACSE to merchant?: How Italian BESS industry has matured",
+   "title": "이탈리아 BESS 시장, MACSE 경매 2회 이후 머천트 수익모델로 이동",
+   "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
+   "summary": "정부 장기계약 경매(MACSE) 두 차례를 거친 이탈리아 ESS 업계의 수익구조 변화를 분석했다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "4ffbc700acaeb50f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Canary Media",
+   "orig": "Virtual power plants may finally take off under new permitting law",
+   "title": "美 인허가개혁법(BAAJA), 계통운영자에 18개월 내 분산자원 시장 개방 의무화",
+   "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+   "summary": "2108조에 따라 180일 내 규칙 제안, FERC 180일 내 승인 절차를 거친다. 최소 단위는 기기 5kW·집합 100kW, 15분 내 급전 가능해야 하며, DOE는 2030년 VPP 80~160GW를 추정한다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "1b70df6f4e73e424"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "Energy-Storage.News",
+   "orig": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
+   "title": "사프트, 일본 RS에셋어드바이저스와 ESS 2건 100MW/200MWh 공급계약",
+   "url": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/",
+   "summary": "토탈에너지스 자회사 사프트가 일본 2개 사업에 BESS 장비를 공급한다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "d926dcc2ba767e89"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "Energy-Storage.News",
+   "orig": "Trina Storage completes commissioning of 56 MW / 168 MWh BESS in Lithuania",
+   "title": "트리나스토리지, 리투아니아 56MW/168MWh ESS 시운전 완료",
+   "url": "https://www.energy-storage.news/industry-updates/trina-storage-completes-commissioning-of-56-mw-168-mwh-battery-energy-storage-project-in-lithuania/",
+   "summary": "3시간형 설비다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "ac263f1602b59104"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "PV Tech",
+   "orig": "IMIP to develop 261MW solar PV plant in Indonesia",
+   "title": "인니 IMIP 산업단지, 술라웨시에 261MW 태양광 건설…2027년 4월 가동 목표",
+   "url": "https://www.pv-tech.org/imip-develop-261mw-solar-pv-plant-indonesia/",
+   "summary": "니켈 가공단지인 IMIP가 중부 술라웨시에 260.88MWp 규모로 짓는다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "e32782f14238f199"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-11",
+   "source": "PV Tech",
+   "orig": "Masdar signs PPA for 400MW floating solar project in Malaysia",
+   "title": "마스다르, 말레이시아 사라왁 400MW 수상태양광 PPA 체결",
+   "url": "https://www.pv-tech.org/masdar-signs-ppa-400mw-floating-solar-pv-malaysia/",
+   "summary": "사라왁에너지 계열사와 맺은 전력구매계약이다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "09a13f3f10bdc805"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "PV Tech",
+   "orig": "Arevon puts 124MWdc Illinois solar project into commercial operation",
+   "title": "아레본, 美 일리노이 124MWdc 태양광 상업운전 개시",
+   "url": "https://www.pv-tech.org/arevon-puts-124mwdc-illinois-solar-project-into-commercial-operation/",
+   "summary": "잭슨카운티 빅머디 사업이다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "e28139041b7c320f"
+  },
+  {
+   "cat": "corp",
+   "tag": "glco",
+   "date": "2026-12-10",
+   "source": "PV Tech",
+   "orig": "GameChange secures 411MWp of solar tracker contracts in Latin America",
+   "title": "게임체인지솔라, 콜롬비아·칠레 트래커 411MWp 수주…중남미 누적 2.5GW 초과",
+   "url": "https://www.pv-tech.org/gamechange-411mwp-solar-tracker-contracts-latin-america/",
+   "summary": "트래커와 고정식 구조물 계약을 포함한다.",
+   "related": [],
+   "addedAt": "2026-12-12T07:20+09:00",
+   "id": "f803198e8535beed"
   }
  ],
  "demand": {
